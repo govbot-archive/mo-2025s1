@@ -1,0 +1,88 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 15",
+  "title": "Prohibits any form of environmental manipulation",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Agriculture",
+    "Environmental Protection"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 15 - The act prohibits the use of environmental manipulation, as defined in the act, in this state.  This provision shall not prevent the use of pesticides on any farming or ranching operation.  Any person using a form of environmental manipulation shall be held civilly liable for damages resulting from such use. \r\n\r\n\tThe act is identical to a provision in SB 297 (2025), a provision in SB 1318 (2024), and a provision in SB 84 (2023).\r\nJULIA SHEVELEVA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Prohibits any form of environmental manipulation"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb15"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mike Moon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Mike Moon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3280S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB15.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267459",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3280S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

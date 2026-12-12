@@ -1,0 +1,91 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 10",
+  "title": "Establishes provisions relating to stadium financing, including the No Taxation, All Donation Act and the No Dog in the Fight Act",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Administration, Office of",
+    "Athletics",
+    "Economic Development",
+    "Economic Development, Department of",
+    "Entertainment, Sports and Amusements"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 10 - This act creates the \"No Taxation, All Donation Act\".  The state of Missouri, acting through the Department of Economic Development and the Office of Administration, may, upon such terms and with reasonable consideration as it may determine, subject to appropriation, expend funds from the \"No Taxation, All Donation Fund\", created by this act, for the purpose of aiding in the planning, undertaking, financing, or carrying out of an athletic and entertainment facility project for which application is made to the Department and approved by the Director and the Commissioner of Administration. Any individual may make a donation to the No Taxation, All Donation Fund. Any individual who donates more than $10,000 in the aggregate shall be entitled to free parking at the facility that is funded, in whole or in part, by this act.\r\n\r\n\tThe act also creates the \"No Dog in the Fight Act,\" which prohibits any athletic and entertainment facility that is funded, in whole or in part, through the \"No Taxation, All Donation Act\" from realizing more than 20% in profits off of any food sold on the premises of the facility.\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Establishes provisions relating to stadium financing, including the No Taxation, All Donation Act and the No Dog in the Fight Act"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb10"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rick Brattin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rick Brattin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3294S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB10.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267445",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3294S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

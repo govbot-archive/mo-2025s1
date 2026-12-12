@@ -1,0 +1,90 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 9",
+  "title": "Modifies provisions relating to property taxes",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Counties",
+    "Political Subdivisions",
+    "State Tax Commission",
+    "Taxation and Revenue - Property"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 9 - This act modifies provisions relating to property taxes.\r\n\r\nPROPERTY TAX CREDIT\r\n\tThis act authorizes Jackson County to grant a property tax credit to eligible taxpayers residing in such county, provided such county has adopted an ordinance authorizing such credit, or a petition in support of such credit is delivered to the governing body of the county and is subsequently submitted to and approved by the voters, as described in the act.\r\n\r\n\tEligible taxpayers are defined as residents who: 1) are the owner of record of or have a legal or equitable interest in a homestead; and 2) are liable for the payment of real property taxes on such homestead.\r\n\r\n\tThe amount of the property tax credit shall be equal to the difference between the real property tax liability on the homestead in a given year minus the real property tax liability on such homestead in the year in which the taxpayer became an eligible taxpayer, provided that the real property tax liability on an eligible taxpayer's homestead as determined in the taxpayer's initial credit year may be increased by no more than five percent during a reassessment year.\r\n\r\n\tA credit granted pursuant to this act shall be applied when calculating the eligible taxpayer's property tax liability for the tax year. The amount of the credit shall be noted on the statement of tax due sent to the eligible taxpayer by the county collector.\r\n\r\n\tThe amount of property tax credits authorized by a county pursuant to this act shall be considered tax revenue actually received by the county for the purposes of calculating property tax levies. (Section 137.1100)\r\n\r\n\tThis provision is identical to SS/SCS/SB 87 (2025) and similar to SS/SCS/HB 999(2025).\r\n\r\nSTATE TAX COMMISSION RATIO STUDIES\r\n\tCurrent law requires the State Tax Commission to equalize the valuation of each class and subclass of property among the respective counties. This act requires the Commission to utilize ratio studies to determine whether a class or subclass is valued below or above its true value, as described in the act. (Section 138.390)\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to property taxes"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb9"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Joe Nicola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Joe Nicola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3296S.02I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB9.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267444",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3296S.02I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

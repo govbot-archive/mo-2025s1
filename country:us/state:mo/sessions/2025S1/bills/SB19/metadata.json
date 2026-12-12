@@ -1,0 +1,88 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 19",
+  "title": "Modifies provisions relating to the State Tax Commission",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "State Tax Commission",
+    "Taxation and Revenue - General"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 19 - Current law provides that the State Tax Commission shall be composed of three members to be appointed by the Governor with the advice and consent of the Senate. This act provides that, upon the expiration of the term of a member of the Commission, in lieu of an appointment by the Governor, the vacancy on the Commission shall be filled at the next general election day by a vote of the people.\r\n\r\nMembers elected to the Commission pursuant to this act shall serve two year terms, and no person shall serve as a member for more than six terms. Each commissioner elected pursuant to this act shall hold office until his or her successor shall qualify.\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to the State Tax Commission"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb19"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nick Schroer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Schroer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3316S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB19.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267470",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3316S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

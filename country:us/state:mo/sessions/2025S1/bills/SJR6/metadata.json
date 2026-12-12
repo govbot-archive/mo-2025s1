@@ -1,0 +1,88 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SJR 6",
+  "title": "Modifies provisions relating to constitutional amendments",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [
+    "Constitutional Amendments",
+    "Initiative and Referendum Petitions"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SJR 6 - This constitutional amendment, if approved by the voters, makes modifications to the process for proposing and approving constitutional amendments.\r\n\r\n\tCurrently, any constitutional amendment or new constitution takes effect when approved by a simple majority of the votes cast on the measure. This constitutional amendment requires any constitutional amendment or new constitution to be approved by both a simple majority of the votes cast on the measure statewide as well as a simple majority of the votes cast in a majority of the state House of Representatives districts.\r\n\r\n\tThe amendment creates new restrictions relating to the activity of foreign nationals and sources connected to foreign nationals, as those terms are defined in the act, with respect to proposing and advocating for or against proposed constitutions and constitutional amendments. Specifically, it shall be unlawful for:\r\n1.\t\tA foreign national or a source connected to a foreign national to sponsor an initiative petition proposing a constitutional amendment;\r\n\t2.\tA foreign national or a source connected to a foreign national to directly or indirectly make contributions or donations of money, or make an express or implied promise to make such contributions or donations, in connection with an election on a proposed constitution or constitutional amendment or contributions in support of or opposition to a proposed constitution or constitutional amendment;\r\n\t3.\tA foreign national or a source connected to a foreign national to directly or indirectly make an expenditure, independent expenditure, or disbursement for an electioneering communication, whether print, broadcast, or digital media, or otherwise, related to a proposed constitution or constitutional amendment; \r\n\t4.\tA foreign national or a source connected to a foreign national to directly or indirectly make a contribution to an individual or entity for the purpose of funding preliminary activity preceding the formation of a committee in support or opposition to proposed constitution or constitutional amendment; or\r\n\t5.\tA person to solicit, accept, or receive, directly or indirectly, a contribution or donation from a foreign national or a source connected to a foreign national, in connection with a proposed constitution or constitutional amendment.\r\n\r\nIf a constitutional amendment is proposed by initiative petition, and the petition proponent, or committee associated with the proponent, knowingly violated the foregoing restrictions governing foreign activity, the amendment shall be deemed void even if it received the requisite votes for approval.\r\n\t\r\n\tCertain provisions in this constitutional amendment are similar to the introduced SJR 74 (2024), SJR 48 (2024), SJR 59 (2024), SJR 61 (2024), and a provision in SJR 83 (2024), SJR 28 (2023), SJR 33 (2023), provisions in SJR 2 (2023), SJR 10 (2023), SJR 17 (2023), HJR 18 (2023), and HCS/HJR 30 (2023).\r\nSCOTT SVAGERA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to constitutional amendments"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sjr6"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mike Moon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Mike Moon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3291S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SJR6.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267463",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3291S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

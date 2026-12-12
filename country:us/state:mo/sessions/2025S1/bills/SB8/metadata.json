@@ -1,0 +1,87 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 8",
+  "title": "Authorizes a state sales tax exemption for food",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Taxation and Revenue - Sales and Use"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 8 - Current law taxes retail sales of food, as defined in current law, at a rate of one percent. This act provides that retail sales of food shall be exempt from state sales taxes.\r\n\r\n\tThis act is identical to SCS/SB 161 (2023) and to a provision in SB 57 (2025) and SCS/HCS/HB 154 (2023), and is substantially similar to SB 659 (2025), HB 1418 (2024), HB 1464 (2024), HB 2174 (2024), HB 260 (2023), HB 452 (2023), HB 591 (2023), HB 896 (2023), HCS#2/HB 1992 (2022), HB 1817 (2022), and HB 2530 (2022), and to a provision in HB 2815 (2024), HB 2887 (2024), HB 377 (2023), HCS/HBs 876, 771, 676 & 551 (2023), HB 1136 (2023), HB 1779 (2022), and HB 2249 (2022).\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Authorizes a state sales tax exemption for food"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb8"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brad Hudson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Brad Hudson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3302S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB8.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267443",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3302S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

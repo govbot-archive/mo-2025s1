@@ -1,0 +1,123 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 2",
+  "title": "To appropriate money for the several departments and offices of state government, and the several divisions and programs thereof, for planning and capital improvements",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Appropriations",
+    "Capital Improvements"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 2 - Capital Improvements\r\n\r\n.          Governor                     Senate\r\n\r\nGR       $            0            $  328,042,192\r\nFEDERAL               0                91,159,575\r\nOTHER                 0                94,399,490\r\n         ______________            ______________\r\nTOTAL    $            0            $  513,601,257\r\n\r\n\r\n\r\n.            House                     Final\r\nGR       $                         $             \r\nFEDERAL                                          \r\nOTHER                                            \r\n.        ______________            ______________\r\nTOTAL    $                         $             \r\nADAM KOENIGSFELD"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To appropriate money for the several departments and offices of state government, and the several divisions and programs thereof, for planning and capital improvements"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb2"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Appropriations Committee",
+      "date": "2025-06-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Appropriations Committee",
+      "date": "2025-06-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Appropriations Committee",
+      "date": "2025-06-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lincoln Hough",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Lincoln Hough\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3306S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267446",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3306S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

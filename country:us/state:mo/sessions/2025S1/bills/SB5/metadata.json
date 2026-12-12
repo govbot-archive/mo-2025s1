@@ -1,0 +1,87 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 5",
+  "title": "Modifies provisions regarding income taxes, including the imposition of a 4% flat income tax",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Taxation and Revenue - Income"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 5 - Current law imposes a graduated income tax rate and authorizes reductions in the top rate of income tax contingent on certain state revenue collections, with an eventual top rate of 4.5%. This act provides that, for all tax years beginning on or after January 1, 2026, there shall be a flat income tax rate of 4% on all taxable income.\r\n\r\n\tThis act also provides for additional reductions in the rate of tax until the income tax is eliminated.  The reductions shall be equal to 0.1% and shall occur when the amount of net general revenue collected in the previous fiscal year exceeds the highest amount of net general revenue collected in any of the three fiscal years prior to such fiscal year by at least $120 million. (Section 143.011)\r\n\r\n\tCurrent law also authorizes an income tax deduction for a portion of federal income taxes paid. This act eliminates such deduction beginning with the 2026 tax year. (Section 143.171)\r\n\r\n\tThis act is similar to SB 220 (2025).\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions regarding income taxes, including the imposition of a 4% flat income tax"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb5"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nick Schroer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Schroer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3273S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB5.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267453",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3273S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

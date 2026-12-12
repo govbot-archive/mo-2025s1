@@ -1,0 +1,88 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 16",
+  "title": "Phases out the corporate income tax",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Corporations",
+    "Taxation and Revenue - Income"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 16 - This act phases out the corporate income tax over a period of years beginning with the 2026 tax year.  Each annual reduction in the tax rate shall be by 0.8%, and beginning with the 2030 tax year there shall be no income tax on corporate income.  \r\n\r\n\tThis act is identical to SB 370 (2025), SB 1029 (2024) and is similar to SB 823 (2024), HB 2274 (2024), SS/SCS/SBs 93 & 135 (2023), HB 1131 (2023), SB 701 (2022) , SB 393 (2021), and HB 2239 (2020), and to a provision in HCS/SS/SB 23 (2023), HCS/SS#3/SCS/SB 131 (2023), HCS/SS/SCS/SB 133 (2023), HCS/SS/SB 143 (2023), SCS/HCS#2/HB 713 (2023), HCS/HBs 816 & 660 (2023), and SB 18 (2022 First Extraordinary Session).\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Phases out the corporate income tax"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb16"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Karla May",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Karla May\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3278S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB16.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267460",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3278S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

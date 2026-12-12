@@ -1,0 +1,87 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 14",
+  "title": "Imposes a tax on certain income to provide disaster relief",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Taxation and Revenue - Income"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 14 - In addition to the income tax imposed by current law, beginning with the 2026 calendar year, this act imposes an additional tax of 1% on all Missouri taxable income in excess of $1 million. The revenue derived from such tax shall be deposited in the Disaster Relief Fund, which is created by the act. Seventy-five percent of such moneys shall be reserved for emergencies located in any area wholly or partially located within the City of St. Louis. The remaining twenty-five percent of the moneys may be used for emergencies located in any other area of the state.\r\n\r\n\tThe tax imposed by this act shall expire on December 31, 2028.\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Imposes a tax on certain income to provide disaster relief"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb14"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stephen Webber",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Stephen Webber\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3301S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB14.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267458",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3301S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

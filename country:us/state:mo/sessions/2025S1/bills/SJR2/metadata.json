@@ -1,0 +1,89 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SJR 2",
+  "title": "Modifies provisions relating to taxation",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [
+    "Constitutional Amendments",
+    "Taxation and Revenue - General",
+    "Taxation and Revenue - Property"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SJR 2 - This constitutional amendment modifies provisions relating to taxation.\r\n\r\nREAL PROPERTY TAX LIABILITIES\r\n\tThis constitutional amendment, if approved by the voters, authorizes an eligible taxpayer to claim a property tax credit on the taxpayer's residential real property tax liability. Eligible taxpayers are defined as residents who: 1) are the owner of record of or have a legal or equitable interest in a homestead; and 2) are liable for the payment of real property taxes on such homestead.\r\n\r\n\tThe amount of the property tax credit shall be equal to the difference between the real property tax liability on the homestead in a given year minus the real property tax liability on such homestead in the year in which the taxpayer became an eligible taxpayer.\r\n\r\n\tA credit granted pursuant to this amendment shall be applied when calculating the eligible taxpayer's property tax liability for the tax year. The amount of the credit shall be noted on the statement of tax due sent to the eligible taxpayer by the county collector.\r\n\r\nTAXATION OF UNREALIZED GAINS\r\n\tThis constitutional amendment, if approved by the voters, prohibits any taxes from being imposed on any unrealized gains accrued on any asset prior to the sale of such asset. (Section 4(e))\r\n\r\n\tThis amendment is identical to SJR 53 (2025). \r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to taxation"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sjr2"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rick Brattin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rick Brattin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3308S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SJR2.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267447",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3308S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}

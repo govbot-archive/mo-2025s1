@@ -1,0 +1,89 @@
+{
+  "legislative_session": "2025S1",
+  "identifier": "SB 7",
+  "title": "Repeals provisions specifying local ordinances may require certain insurance proceeds be held or used as security for the vacation, demolition, or repair of nuisance properties",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Insurance - General",
+    "Insurance - Property",
+    "Political Subdivisions"
+  ],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 7 - Under current law, certain political subdivisions may enact ordinances providing for the vacation, demolition, or repair of nuisance properties detrimental to the health, safety, or welfare of residents.\r\n\r\n\tThis act repeals provisions specifying the ordinances may establish procedures for up to 25% of an insurance claim paid on the property to be held or used by the political subdivision as security for the property's vacation, demolition, or repair.\r\nERIC VANDER WEERD"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Repeals provisions specifying local ordinances may require certain insurance proceeds be held or used as security for the vacation, demolition, or repair of nuisance properties"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2025s1-sb7"
+    }
+  ],
+  "actions": [
+    {
+      "description": "S First Read",
+      "date": "2025-06-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T20:33:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nick Schroer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Schroer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3284S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/25info/pdf-bill/E1/intro/SB7.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2025&billid=18267441",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3284S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T20:33:53Z"
+  }
+}
