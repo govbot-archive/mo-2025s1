@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+HOUSE BILL NO. 7
+103RD GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE CUPPS.
+3335H.01I JOSEPHENGLER,ChiefClerk
+AN ACT
+To amend chapter 100, RSMo, by adding thereto one new section relating to economic
+incentives for athletic facility construction.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 100, RSMo, is amended by adding thereto one new section, to be
+2 known as section 100.247, to read as follows:
+100.247. Notwithstanding any provision of law to the contrary, any state
+2 economic incentive applied for and received by the Kansas City Royals Major League
+3 Baseball Franchise that is designated for the construction of a new stadium or athletic
+4 complex shall be used solely for such construction in either downtown Kansas City or in
+5 the County of Barry.
+✔
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

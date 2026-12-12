@@ -1,0 +1,739 @@
+Title: 
+Official Title: 
+Source: versions - 3288S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+SENATE BILL NO. 12
+103RD GENERAL ASSEMBLY
+Introduced by Senator Webber
+3288S.01I Kristina Martin, Secretary
+AN ACT
+To appropriate money for the several departments and offices of state government, and the
+several divisions and programs thereof, for planning and capital improvements,
+including but not limited to, major additions and renovations, new structures, and land
+improvements or acquisitions, to be expended only as provided in Article IV, Section
+28 of the Constitution of Missouri for the fiscal period beginning July 1, 2025, and
+ending June 30, 2026.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+1 There is appropriated out of the State Treasury, to be expended only as provided in
+2 Article IV, Section 28 of the Constitution of Missouri, for the purpose of funding each
+3 department, division, agency, and program described herein for the item or items stated, and
+4 for no other purpose whatsoever, chargeable to the fund designated for the period beginning
+5 July 1, 2025, and ending June 30, 2026, as follows:
+1 Section 1.005. To the Department of Higher Education and Workforce
+2 Development
+3 For the University of Missouri
+4 For the planning, design, and construction of the Radioisotope Science
+5 Center at the University of Missouri Research Reactor (MURR)
+6 on the Columbia campus
+7 From General Revenue Fund (1101) .......................................................................$75,000,000
+1 Section 1.010. To the Office of Administration
+
+2
+2 For planning, design, construction, renovation, land acquisition,
+3 upgrades, and redevelopment of the former Missouri State
+4 Penitentiary site in Jefferson City
+5 From General Revenue Fund (1101) .......................................................................$15,000,000
+1 Section 1.015. To the Office of Administration
+2 For planning, design, construction, renovation, land acquisition,
+3 upgrades, and redevelopment of parking at the Keathley State
+4 Office Building
+5 From General Revenue Fund (1101) ............................................................................$700,000
+1 Section 1.020. To the Office of Administration
+2 For the Department of Agriculture
+3 For the Missouri State Fair
+4 For planning, design, construction, renovation, land acquisition, and
+5 upgrades of a livestock support barn and a stalling barn at the
+6 Missouri State Fair
+7 From State Fair Bond Proceeds Fund (1336) ..........................................................$55,000,000
+1 Section 1.025. To the Office of Administration
+2 For the Department of Natural Resources
+3 For the planning, design, maintenance, demolition, land acquisition, and
+4 construction of a new library and research center at the Missouri
+5 University of Science and Technology campus
+6 From General Revenue Fund (1101) .........................................................................$6,345,968
+1 Section 1.030. To the Department of Natural Resources
+2 For the Division of State Parks
+3 For state park and historic site capital improvement expenditures,
+4 including design, construction, renovation, maintenance, repairs,
+5 replacements, improvements, adjacent land purchases,
+6 installation and replacement of interpretive exhibits, water and
+7 wastewater improvements, maintenance and repair to existing
+8 roadways, parking areas, and trails, acquisition, restoration, and
+9 marketing of endangered historic properties, and expenditure of
+10 recoupments, donations, and grants
+11 From Department of Natural Resources Federal Fund (1140) ..................................$8,000,000
+
+3
+12 From State Park Earnings Fund (1415) .......................................................................2,250,000
+13 From Parks Sales Tax Fund (1613) ..................................................................... 3,000,000
+14 Total .........................................................................................................................$13,250,000
+1 Section 1.035. To the Department of Natural Resources
+2 For the construction, renovation and improvements to stormwater
+3 facilities for a public body organized under Chapter 245 RSMo,
+4 which contains a wastewater treatment plant located in a county
+5 with population of over one million inhabitants, provided that a
+6 local match be provided by the levee district in funds previously
+7 invested towards stormwater, sewer and water infrastructure to
+8 support industrial development
+9 From General Revenue Fund (1101) .........................................................................$9,000,000
+1 Section 1.040. To the Department of Conservation
+2 For stream access acquisition and development; lake site acquisition and
+3 development; financial assistance to other public agencies or in
+4 partnership with other public agencies; land acquisition for
+5 upland wildlife, state forests, wetlands, and natural areas and
+6 additions to existing areas; for major improvements and repairs
+7 (including materials, supplies, and labor) to buildings, roads,
+8 hatcheries, and other departmental structures; and for soil
+9 conservation activities, erosion control, and land improvement on
+10 department land
+11 From Conservation Commission Fund (1609) ........................................................$20,600,000
+1 Section 1.045. To the Office of Administration
+2 For the Department of Public Safety
+3 For planning, land acquisition, design, construction, maintenance, repair,
+4 and improvements of the Missouri State Highway Patrol Troop
+5 A Pre-Trip Building
+6 From State Highways and Transportation Department Fund (1644)............................$800,000
+1 Section 1.050. To the Office of Administration
+2 For the Department of Public Safety
+3 For planning, land acquisition, design, construction, maintenance, repair,
+4 and improvements of the Missouri State Highway Patrol Troop E
+5 Crime Lab
+6 From State Highways and Transportation Department Fund (1644).......................$12,749,490
+
+1 Section 1.055. To the Office of Administration
+2 For the Missouri Veterans’ Commission
+3 For the purpose of supporting a project providing temporary housing for
+4 veterans located in a city not within a county which has a proven
+5 track record in five states with two locations in Missouri. The
+6 funding shall be for matching funds to construct homes with
+7 fewer than 450 square feet of living space on a campus that
+8 supports the veterans’ physical and mental health needs to
+9 transition to sustainable living.
+10 From General Revenue Fund (1101) ............................................................................$500,000
+1 Section 1.060. To the Office of Administration
+2 For the Department of the National Guard
+3 For design and construction of National Guard facilities statewide
+4 From Adjutant General Federal Fund (1190) ..........................................................$35,000,000
+1 Section 1.065. To the Office of Administration
+2 For the Department of the National Guard
+3 For design and construction of the Jefferson Barracks Readiness Center
+4 and Field Maintenance Shop
+5 From General Revenue Fund (1101) .......................................................................$15,904,515
+1 Section 1.070. To the Office of Administration
+2 For the Department of the National Guard
+3 For the purchase and installation of an emergency generator at the
+4 Missouri Aviation Classification Repair Depot
+5 From General Revenue Fund (1101) .........................................................................$1,331,646
+1 Section 1.075. To the Office of Administration
+2 For the Department of Mental Health
+3 For the construction of a 200-bed mental health hospital in conjunction
+4 with a non-state governmental acute care hospital operating
+5 inpatient behavioral health beds in a state-owned facility
+6 From Federal Earnings Fund (1558) ........................................................................$48,159,575
+1 Section 1.080. To the Office of Administration
+2 For the Department of Social Services
+3 For planning, design, construction, renovation, upgrades, and
+4 improvements at Camp Avery
+
+5
+5 From General Revenue Fund (1101) ............................................................................$607,607
+1 Section 1.085. To the Office of Administration
+2 For the Department of Social Services
+3 For planning, design, construction, renovation, and land acquisition for
+4 a new youth center in the St. Louis region
+5 From General Revenue Fund (1101) .........................................................................$4,437,631
+1 Section 1.090. To the Office of Administration
+2 For the Supreme Court
+3 For planning, design, construction, renovation, upgrades, and
+4 improvements to the Supreme Court building
+5 From Missouri State Capitol Commission Capitol Preservation
+6 Fund (1202) ....................................................................................................$2,168,112
+1 Section 1.095. To the Office of Administration
+2 For the Department of Elementary & Secondary Education
+3 For repairs and renovations to a sheltered workshop in city with more
+4 than four thousand four hundred but fewer than four thousand
+5 nine hundred inhabitants and located in a county with more than
+6 fourteen thousand but fewer than fifteen thousand seven hundred
+7 inhabitants and with a county seat with more than four thousand
+8 five hundred fifty but fewer than four thousand nine hundred
+9 inhabitants, provided there is a local match
+10 From General Revenue Fund (1101) .........................................................................$2,500,000
+1 Section 1.100. To the Office of Administration
+2 For the Department of Elementary & Secondary Education
+3 For building renovations for a not-for-profit organization early childhood
+4 center located in a county with more than forty thousand but
+5 fewer than fifty thousand inhabitants and with a county seat with
+6 more than eighteen thousand but fewer than twenty-one thousand
+7 inhabitants
+8 From General Revenue Fund (1101) .........................................................................$4,000,000
+1 Section 1.105. To the Office of Administration
+2 For the Department of Elementary & Secondary Education
+3 For a program dedicated to educational enrichment, tutoring, and support
+4 in the areas of science, technology, engineering, and math serving
+5 underserved and low-income students in a city with more than
+
+6
+6 four hundred thousand inhabitants and located in more than one
+7 county
+8 From General Revenue Fund (1101) ............................................................................$150,000
+1 Section 1.110. To the Office of Administration
+2 For the Department of Elementary & Secondary Education
+3 For a non-profit corporation formed to provide educational support
+4 services, reach out and support academic educations programs
+5 and teach life skills to support business learning, located in any
+6 city with more than one hundred sixty thousand but fewer than
+7 two hundred thousand inhabitants
+8 From General Revenue Fund (1101) ............................................................................$500,000
+1 Section 1.115. To the Department of Higher Education and Workforce
+2 Development
+3 For the University of Missouri
+4 For expansion of the University of Missouri – Kansas City dental school
+5 into an existing facility on the campus of Missouri Western State
+6 University, located in a city with more than seventy-one thousand
+7 but fewer than seventy-nine thousand inhabitants, provided there
+8 is a local match
+9 From General Revenue Fund (1101) .........................................................................$7,000,000
+1 Section 1.120. To the Department of Higher Education and Workforce
+2 Development
+3 For Southeast Missouri State University
+4 For equipment and facilities to expand programs designed to increase
+5 workforce opportunities in the aviation industry and STEM fields
+6 From General Revenue Fund (1101) .........................................................................$7,000,000
+1 Section 1.125. To the Department of Higher Education and Workforce
+2 Development
+3 For North Central Missouri College
+4 For maintenance, repairs, improvements, and renovations to an
+5 agriculture building
+6 From General Revenue Fund (1101) .........................................................................$2,000,000
+1 Section 1.130. To the Department of Higher Education and Workforce
+2 Development
+3 For St. Louis Community College
+
+7
+4 For the ALXUSA career essentials training program in a city not within
+5 a county
+6 From General Revenue Fund (1101) .........................................................................$1,200,000
+1 Section 1.135. To the Department of Higher Education and Workforce
+2 Development
+3 For a university specializing in ministry and professional studies degrees
+4 located in any city with more than one hundred sixty thousand
+5 but fewer than two hundred thousand inhabitants, for
+6 maintenance, repairs, improvements or renovations
+7 From General Revenue Fund (1101) .........................................................................$2,400,000
+1 Section 1.140. To the Department of Higher Education and Workforce
+2 Development
+3 For the planning, design and construction of a dormitory on the campus
+4 of Three Rivers Community College in a city with more than
+5 sixteen thousand but fewer than eighteen thousand inhabitants
+6 and that is the county seat of a county with more than forty
+7 thousand but fewer than fifty thousand inhabitants
+8 From General Revenue Fund (1101) .......................................................................$10,000,000
+1 Section 1.145. To the Department of Higher Education and Workforce
+2 Development
+3 For a grant to an independent university located in any city with more
+4 than one hundred sixty thousand but fewer than two hundred
+5 thousand inhabitants for the renovation of a building
+6 From General Revenue Fund (1101) .........................................................................$3,000,000
+1 Section 1.150. To the Department of Higher Education and Workforce
+2 Development
+3 For renovations, to a private arts college founded in 1889, located in any
+4 city with more than twelve thousand five hundred but fewer than
+5 fourteen thousand inhabitants and that is the county seat of a
+6 county with more than twenty-two thousand but fewer than
+7 twenty-five thousand inhabitants
+8 From General Revenue Fund (1101) .........................................................................$1,300,000
+1 Section 1.155. To the Department of Higher Education and Workforce
+2 Development
+
+8
+3 For building renovations of a campus based not for profit organization
+4 located in any city with more than one hundred twenty-five
+5 thousand but fewer than one hundred sixty thousand inhabitants,
+6 founded in 1947 and affiliated with a leading philanthropic
+7 campus based organization established in 1923
+8 From General Revenue Fund (1101) ............................................................................$350,000
+1 Section 1.160. To the Department of Transportation
+2 For distribution to a city with more than eight thousand but fewer than
+3 nine thousand inhabitants and partially located in a county with
+4 more than seven hundred thousand but fewer than eight hundred
+5 thousand inhabitants, for the design and replacement of a bridge,
+6 to include a double box culvert
+7 From General Revenue Fund (1101) ............................................................................$500,000
+1 Section 1.165. To the Department of Transportation
+2 For distribution to a city with more than ten thousand but fewer than
+3 eleven thousand inhabitants and that is the county seat of a county
+4 with more than thirty thousand but fewer than thirty-five
+5 thousand inhabitants, for improvements to a road
+6 From General Revenue Fund (1101) .........................................................................$2,000,000
+1 Section 1.170. To the Department of Transportation
+2 For capital improvement projects at an airport located in a county with
+3 more than twenty-two thousand but fewer than twenty-five
+4 thousand inhabitants and with a county seat with more than two
+5 thousand three hundred but fewer than four thousand inhabitants
+6 From General Revenue Fund (1101) .........................................................................$1,000,000
+1 Section 1.175. To the Department of Transportation
+2 For upgrades to twenty-four crossings that are part of the subdivision
+3 located in or near any city with more than four hundred thousand
+4 inhabitants and located in more than one county
+5 From General Revenue Fund (1101) .........................................................................$7,400,000
+6 For maintenance, repair, infrastructure, or improvements located in or
+7 near any county with more than eight thousand but fewer than
+8 eight thousand nine hundred inhabitants and with a county seat
+
+9
+9 with more than six hundred seventy but fewer than seven hundred
+10 thirty inhabitants
+11 From General Revenue Fund (1101) ...........................................................................5,646,825
+12 For planning, design, maintenance, repair or improvements regarding
+13 roadway realignment located in or near any county with more
+14 than seven hundred thousand but fewer than eight hundred
+15 thousand inhabitants
+16 From General Revenue Fund (1101) ...........................................................................3,600,000
+17 For planning, design, maintenance, repair or improvements regarding
+18 roadway realignment located in or near any county with more
+19 than forty thousand but fewer than fifty thousand inhabitants and
+20 with a county seat with more than eighteen thousand but fewer
+21 than twenty-one thousand inhabitants
+22 From General Revenue Fund (1101) ...........................................................................3,000,000
+23 For upgrades to a crossing to provide for safer passage for the public
+24 located in or near any county with more than seven hundred
+25 thousand but fewer than eight hundred thousand inhabitants
+26 From General Revenue Fund (1101) ................................................................... 500,000
+27 Total .........................................................................................................................$20,146,825
+1 Section 1.180. To the Office of Administration
+2 For the design and construction of a juvenile detention center, to include
+3 administrative offices for juvenile officers, in a city with more
+4 than forty thousand but fewer than fifty-one thousand inhabitants
+5 and partially located in a county with more than seventy thousand
+6 but fewer than eighty thousand inhabitants, provided there is a
+7 local match
+8 From General Revenue Fund (1101) .........................................................................$4,000,000
+1 Section 1.185. To the Office of Administration
+2 For athletic equipment located in an indoor athletic practice facility, and
+3 for training field operations and storage facilities, and for
+4 maintenance, security, and utility renovations at Scanlon Hall and
+5 Leaverton Hall, and for cafeteria equipment and cafeteria
+6 infrastructure improvements located on a public university in a
+
+10
+7 city with more than seventy-one thousand but fewer than seventy-
+8 nine thousand inhabitants
+9 From General Revenue Fund (1101) .........................................................................$2,844,000
+1 Section 1.190. To the Office of Administration
+2 For distribution to a county with more than fifteen thousand seven
+3 hundred but fewer than seventeen thousand six hundred
+4 inhabitants and with a county seat with more than three thousand
+5 but fewer than three thousand six hundred inhabitants, for a
+6 maintenance and equipment shed to be used by county personnel
+7 From General Revenue Fund (1101) ..............................................................................$60,000
+1 Section 1.195. To the Office of Administration
+2 For capital improvements to a courthouse in a county with more than
+3 eight thousand but fewer than eight thousand nine hundred
+4 inhabitants and with a county seat with more than six hundred but
+5 fewer than six hundred seventy inhabitants, provided there is a
+6 local match
+7 From General Revenue Fund (1101) ............................................................................$500,000
+1 Section 1.200. To the Office of Administration
+2 For the Department of Agriculture
+3 For a pedestrian bridge in an unincorporated community in a county with
+4 more than thirty thousand but fewer than thirty-five thousand
+5 inhabitants and with a county seat with more than two thousand
+6 but fewer than three thousand eight hundred inhabitants, provided
+7 that local matching funds must be provided on a 50/50 state/local
+8 basis
+9 From General Revenue Fund (1101) ............................................................................$350,000
+1 Section 1.205. To the Office of Administration
+2 For the Department of Agriculture
+3 For distribution to a non-profit organization in a city not within a county
+4 that focuses on serving communities that exist in food deserts, for
+5 the planning, design, construction, and renovation of a
+6 refrigerated food storage facility, provided there is a local match
+7 From General Revenue Fund (1101) ............................................................................$600,000
+1 Section 1.210. For the Department of Agriculture
+
+11
+2 For the Agriculture Business Development Division
+3 For the Agriculture and Small Business Development Authority, for
+4 biofuel infrastructure projects
+5 From General Revenue Fund (1101) .........................................................................$3,000,000
+1 Section 1.215. To the Department of Natural Resources
+2 For water infrastructure improvements, including water line
+3 replacement, in a city with more than one thousand nine hundred
+4 but fewer than two thousand one hundred fifty inhabitants and
+5 located in a county with more than fifty thousand but fewer than
+6 sixty thousand inhabitants and with a county seat with more than
+7 twelve thousand six hundred but fewer than fifteen thousand
+8 inhabitants
+9 From General Revenue Fund (1101) .........................................................................$2,000,000
+1 Section 1.220. To the Department of Natural Resources
+2 For water infrastructure improvements, including design, engineering,
+3 construction, and replacement of a public water system, in a city
+4 with more than eight thousand but fewer than nine thousand
+5 inhabitants and located in a county with more than sixty thousand
+6 but fewer than seventy thousand inhabitants
+7 From General Revenue Fund (1101) .........................................................................$2,500,000
+1 Section 1.225. To the Department of Natural Resources
+2 For water system infrastructure repairs in a city with more than thirty-six
+3 thousand five hundred but fewer than forty thousand inhabitants
+4 and located in a county with more than eighty thousand but fewer
+5 than one hundred thousand inhabitants and with a county seat
+6 with more than thirteen thousand but fewer than seventeen
+7 thousand inhabitants, provided there is a local match
+8 From General Revenue Fund (1101) ............................................................................$750,000
+1 Section 1.230. To the Office of Administration
+2 For the Department of Economic Development
+3 For the planning, design, construction and/or renovation, and project
+4 management of a comprehensive redevelopment project in the
+5 historic commercial district in a city with more than thirty-six
+6 thousand five hundred but fewer than forty thousand inhabitants
+7 From General Revenue Fund (1101) .......................................................................$20,000,000
+
+1 Section 1.235. To the Office of Administration
+2 For the Department of Economic Development
+3 For the planning, design, renovation and construction of a parking garage
+4 and convention center located in a city with more than forty
+5 thousand but fewer than fifty-one thousand inhabitants and
+6 partially located in a county with more than seventy thousand but
+7 fewer than eighty thousand inhabitants, provided that no funds be
+8 included for the planning, design, or construction of a hotel
+9 From General Revenue Fund (1101) .......................................................................$20,000,000
+1 Section 1.240. To the Office of Administration
+2 For the Department of Economic Development
+3 For infrastructure improvements and display exhibits at a non-profit
+4 science center in a city with more than one hundred sixty
+5 thousand but fewer than two hundred thousand inhabitants
+6 From General Revenue Fund (1101) .........................................................................$2,000,000
+1 Section 1.245. To the Office of Administration
+2 For the Department of Economic Development
+3 For distribution to a nonprofit organization created in 1992 for park
+4 infrastructure upgrades in a county with more than one million
+5 inhabitants to increase access to youth sports and expand capacity
+6 of athletic activities, provided there is a local match
+7 From General Revenue Fund (1101) .........................................................................$5,000,000
+1 Section 1.250. To the Office of Administration
+2 For the Department of Economic Development
+3 For renovation and repairs to a community center climate-controlled
+4 space providing critical needs to surrounding neighborhoods in a
+5 city not within a county, provided that local matching funds must
+6 be provided on a 50/50 state/local basis
+7 From General Revenue Fund (1101) ..............................................................................$87,000
+1 Section 1.255. To the Office of Administration
+2 For the Department of Economic Development
+3 For the planning, design, and construction of a business park
+4 improvement project that seeks to retain and grow businesses in
+5 a city with more than eleven thousand but fewer than twelve
+
+13
+6 thousand five hundred inhabitants and located in a county with
+7 more than one million inhabitants, provided there is a local match
+8 From General Revenue Fund (1101) .........................................................................$3,000,000
+1 Section 1.260. To the Office of Administration
+2 For the Department of Economic Development
+3 For the planning, design, acquisition, and construction of public
+4 infrastructure to support a regional athletics complex to be co-
+5 located with an indoor athletics training facility located in a city
+6 with more than three thousand eight hundred but fewer than four
+7 thousand four hundred inhabitants and located in a county with
+8 more than one hundred thousand but fewer than one hundred
+9 twenty thousand inhabitants and with a county seat with more
+10 than four thousand but fewer than six thousand inhabitants
+11 From General Revenue Fund (1101) .........................................................................$2,100,000
+1 Section 1.265. To the Department of Economic Development
+2 For the planning, design, maintenance or improvements to an athletic
+3 complex located on approximately twenty-one acres located
+4 in any city with more than forty-six thousand but fewer than fifty
+5 one thousand inhabitants, provided that local match be
+6 provided in order to be eligible for state funds
+7 From General Revenue Fund (1101) ............................................................................$500,000
+1 Section 1.270. To the Department of Economic Development
+2 For planning, acquisition, construction, repair and/or renovation and
+3 maintenance, to an industrial development authority in any
+4 county with more than sixty thousand but fewer than seventy
+5 thousand inhabitants in conjunction with an industrial
+6 development authority in any city with more than eighteen
+7 thousand but fewer than twenty thousand inhabitants and that is
+8 the county seat of a county with more than sixty thousand but
+9 fewer than seventy thousand inhabitants and an industrial
+10 development authority in any city with more than eight thousand
+11 but fewer than nine thousand inhabitants and located in a county
+12 with more than sixty thousand but fewer than seventy thousand
+13 inhabitants
+14 From General Revenue Fund (1101) .......................................................................$10,000,000
+
+14
+1 Section 1.275. To the Department of Economic Development
+2 For planning, labor, materials and infrastructure improvements to a street
+3 light maintenance district established in 1961 located in any
+4 county with more than one million inhabitants
+5 From General Revenue Fund (1101) .........................................................................$5,402,000
+1 Section 1.280. To the Department of Economic Development
+2 For planning, acquisition, construction, repair and/or renovation and
+3 maintenance, to a nonprofit corporation formed in 2021 for
+4 educational, humanitarian and charitable purposes, located in any
+5 city with more than one hundred sixty thousand but fewer than
+6 two hundred thousand inhabitants
+7 From General Revenue Fund (1101) .........................................................................$2,500,000
+1 Section 1.285. To the Department of Economic Development
+2 For distribution to a nonprofit organization for the maintenance, repairs,
+3 replacement, and improvements to buildings in the downtown
+4 area of a city with more than one thousand three hundred but
+5 fewer than one thousand five hundred inhabitants, and located in
+6 a county with more than twenty-two thousand but fewer than
+7 twenty-five thousand inhabitants, and with a county seat with
+8 more than twelve thousand five hundred but fewer than sixteen
+9 thousand inhabitants
+10 From General Revenue Fund (1101) ............................................................................$300,000
+1 Section 1.290. To the Department of Economic Development
+2 For distribution to a nonprofit organization that strengthens the economic
+3 vitality and visual appeal of downtown, for the maintenance,
+4 repairs, replacement, and improvements to buildings, located in
+5 any city with more than twelve thousand five hundred but fewer
+6 than fourteen thousand inhabitants and that is the county seat of
+7 a county with more than twenty-two thousand but fewer than
+8 twenty-five thousand inhabitants
+9 From General Revenue Fund (1101) ............................................................................$750,000
+1 Section 1.295. To the Department of Economic Development
+2 For a nonprofit organization located in any county with more than eight
+3 thousand but fewer than eight thousand nine hundred inhabitants
+4 and with a county seat with more than three hundred but fewer
+5 than six hundred inhabitants that teaches discipline and teamwork
+
+15
+6 while striving for excellence to youth, for the planning, design,
+7 acquisition, and construction and improvements at a sports
+8 facility, provided that no local match be required
+9 From General Revenue Fund (1101) ............................................................................$500,000
+1 Section 1.300. To the Department of Economic Development
+2 For a public-private partnership that administers a collaborative network
+3 of regional resource providers, businesses, and organizations
+4 focused on transforming communities in more than 40 counties
+5 in Missouri through support for tech startups, small businesses,
+6 digital workforce talent, and programs designed to enhance
+7 entrepreneurship, innovation, and workforce development
+8 throughout rural Missouri
+9 From General Revenue Fund (1101) .........................................................................$4,000,000
+1 Section 1.305. To the Office of Administration
+2 For the Department of Mental Health
+3 For a nonprofit healthcare organization founded in 1972 and located in a
+4 city not within a county, whose mission is to improve the physical
+5 and behavioral health of individuals, families, and communities;
+6 for the planning, design, construction, and renovation of an
+7 outpatient substance use treatment facility
+8 From General Revenue Fund (1101) ............................................................................$750,000
+1 Section 1.310. To the Department of Mental Health
+2 For design, renovation, and infrastructure improvements at community
+3 based treatment facilities that expand access to care in a more
+4 trauma-informed environment
+5 From General Revenue Fund (1101) .......................................................................$10,000,000
+1 Section 1.315. To the Office of Administration
+2 For the Department of Mental Health
+3 For the planning, design, renovation, expansion, construction, and
+4 upgrades of an autism center in a city with more than fifty-one
+5 thousand but fewer than fifty-eight thousand inhabitants and
+6 located in more than one county
+7 From General Revenue Fund (1101) .........................................................................$1,500,000
+1 Section 1.320. To the Office of Administration
+
+16
+2 For the Department of Social Services
+3 For planning, design, construction, renovations, and equipment for a
+4 building expansion for a substance use disorder/mental health
+5 program for a Federally Qualified Health Center (FQHC) located
+6 in a county with more than two hundred sixty thousand but fewer
+7 than three hundred thousand inhabitants, provided that local
+8 matching funds must be provided on a 50/50 state/local basis
+9 From General Revenue Fund (1101) .........................................................................$3,500,000
+1 Section 1.325. To the Office of Administration
+2 For the Department of Social Services
+3 For an organization located in a city with more than four hundred
+4 thousand inhabitants and located in more than one county that
+5 provides a transitional living and resource center for unhoused
+6 and at-risk youth, for renovation and construction costs, provided
+7 there is a local match
+8 From General Revenue Fund (1101) .........................................................................$1,000,000
+1 Section 1.330. To the Office of Administration
+2 For the Department of Social Services
+3 For a non-profit organization renovation project in a county with more
+4 than thirty thousand but fewer than thirty-five thousand
+5 inhabitants and with a county seat with more than two thousand
+6 but fewer than three thousand eight hundred inhabitants
+7 From General Revenue Fund (1101) .........................................................................$1,125,000
+1 Section 1.335. To the Office of Administration
+2 For the Department of Social Services
+3 For capital equipment for a hospital in a city with more than nine
+4 thousand but fewer than ten thousand inhabitants and that is the
+5 county seat of a county with more than nineteen thousand but
+6 fewer than twenty-two thousand inhabitants
+7 From General Revenue Fund (1101) .........................................................................$2,000,000
+1 Section 1.340. To the Office of Administration
+2 For the Department of Social Services
+3 For capital equipment for a hospital in a city with more than three
+4 thousand eight hundred but fewer than four thousand four
+
+17
+5 hundred inhabitants and located in a county with more than
+6 fifteen thousand seven hundred but fewer than seventeen
+7 thousand six hundred inhabitants and with a county seat with
+8 more than four thousand two hundred ten but fewer than six
+9 thousand inhabitants
+10 From General Revenue Fund (1101) .........................................................................$1,000,000
+1 Section 1.345. To the Office of Administration
+2 For the Department of Social Services
+3 For the planning, design, construction, renovations, maintenance,
+4 repairs, and/or upgrades to a hospital in a city with more than four
+5 thousand four hundred but fewer than four thousand nine hundred
+6 inhabitants and located in a county with more than fourteen
+7 thousand but fewer than fifteen thousand seven hundred
+8 inhabitants and with a county seat with more than four thousand
+9 five hundred fifty but fewer than four thousand nine hundred
+10 inhabitants
+11 From General Revenue Fund (1101) .........................................................................$6,800,000
+1 Section 1.350. To the Office of Administration
+2 For the Department of Social Services
+3 For the planning, design, construction, renovations, maintenance,
+4 repairs, and/or upgrades to a hospital in a county with more than
+5 five thousand but fewer than six thousand inhabitants and with a
+6 county seat with more than one thousand six hundred but fewer
+7 than two thousand six hundred inhabitants
+8 From General Revenue Fund (1101) .........................................................................$4,000,000
+1 Section 1.355. To the Office of Administration
+2 For the Department of Social Services
+3 For the planning, design, upgrades, renovations, construction, and/or
+4 equipment purchases for a hospital in a county with more than
+5 four thousand five hundred but fewer than five thousand
+6 inhabitants and with a county seat with fewer than one thousand
+7 seven hundred thirty-three inhabitants
+8 From General Revenue Fund (1101) .........................................................................$2,000,000
+1 Section 1.360. To the Office of Administration
+
+18
+2 For the Department of Social Services
+3 For the design, development, and implementation of an electronic health
+4 record system for a healthcare provider located in a county with
+5 more than fourteen thousand but fewer than fifteen thousand
+6 seven hundred inhabitants and with a county seat with more than
+7 five thousand five hundred but fewer than eight thousand
+8 inhabitants
+9 From General Revenue Fund (1101) .........................................................................$1,200,000
+1 Section 1.365. To the Office of Administration
+2 For the Department of Social Services
+3 For the design, renovation and construction costs for the expansion of an
+4 emergency department, to include a behavioral health unit within
+5 the department, for a regional hospital in a city with more than
+6 seventy-one thousand but fewer than seventy-nine thousand
+7 inhabitants
+8 From General Revenue Fund (1101) .........................................................................$1,000,000
+1 Section 1.370. To the Office of Administration
+2 For the Department of Social Services
+3 For the planning, design, construction, and renovation of an existing
+4 structure for the expansion of a surgical unit, to include capital
+5 equipment, at a hospital in a city with more than three thousand
+6 but fewer than three thousand four hundred inhabitants and
+7 located in a county with more than fifteen thousand seven
+8 hundred but fewer than seventeen thousand six hundred
+9 inhabitants and with a county seat with more than three thousand
+10 six hundred but fewer than four thousand two hundred ten
+11 inhabitants, provided there is a local match
+12 From General Revenue Fund (1101) .........................................................................$2,000,000
+1 Section 1.375. To the Office of Administration
+2 For the Department of Social Services
+3 For distribution to a city with more than seven hundred sixty but fewer
+4 than eight hundred fifty-five inhabitants and that is the county
+5 seat of a county with more than twenty-two thousand but fewer
+6 than twenty-five thousand inhabitants, for the planning, design,
+
+19
+7 and construction of a wellness center, provided that local
+8 matching funds must be provided on a 50/50 state/local basis
+9 From General Revenue Fund (1101) .........................................................................$2,250,000
+1 Section 1.380. To the Office of Administration
+2 For the Department of Social Services
+3 For planning, design, construction, renovation, upgrades, and
+4 improvements to a facility previously operated by the Division of
+5 Youth Services and in a county with more than fifteen thousand
+6 seven hundred but fewer than seventeen thousand six hundred
+7 inhabitants and with a county seat with more than four thousand
+8 two hundred ten but fewer than six thousand inhabitants, to
+9 provide appropriate placement and treatment for high needs
+10 children in foster care
+11 From General Revenue Fund (1101) .........................................................................$6,500,000
+1 Section 1.385. To the Department of Social Services
+2 For after school support programs to a statewide nonprofit that enables
+3 all young people, especially those who need us most, to reach
+4 their full potential as productive, caring, responsible citizens
+5 From General Revenue Fund (1101) .........................................................................$8,000,000
+1 Section 1.390. To the Department of Social Services
+2 For planning, acquisition, construction, repair and/or renovation and
+3 maintenance to an organization located in any county with more
+4 than two hundred sixty thousand but fewer than three hundred
+5 thousand inhabitants that is committed to enabling all young
+6 people to reach their full potential as productive, caring,
+7 responsible citizens
+8 From General Revenue Fund (1101) .........................................................................$1,500,000
+1 Section 1.395. To the Office of Administration
+2 For the Lieutenant Governor
+3 For the design, engineering, and construction costs for a museum that
+4 honors General Omar Bradley in a city with more than twelve
+5 thousand five hundred but fewer than fourteen thousand
+6 inhabitants and located in a county with more than twenty-two
+7 thousand but fewer than twenty-five thousand inhabitants and
+8 with a county seat with more than nine hundred but fewer than
+
+20
+9 one thousand four hundred inhabitants, provided there is a local
+10 match
+11 From General Revenue Fund (1101) .........................................................................$1,500,000
+1 Section 1.400. To the Office of Administration
+2 For the Lieutenant Governor
+3 For infrastructure upgrades and improvements at a facility operated by a
+4 non-profit theater organization in a city with more than four
+5 hundred thousand inhabitants and located in more than one
+6 county
+7 From General Revenue Fund (1101) .........................................................................$5,000,000
+1 Section 1.405. To the Office of Administration
+2 For the Lieutenant Governor
+3 For the renovation and infrastructure improvements, including
+4 enhancements to exhibits, at a museum in a city with more than
+5 seventy-one thousand but fewer than seventy-nine thousand
+6 inhabitants that educates visitors about an express postal delivery
+7 system in the mid-nineteenth century and of westward expansion
+8 of the United States, provided there is a 90/10 state/local match
+9 From General Revenue Fund (1101) ............................................................................$800,000
+1 Section 1.410. To the Office of Administration
+2 For the Secretary of State
+3 For the planning, design, and construction of a library in a city with more
+4 than two thousand one hundred fifty but fewer than two thousand
+5 four hundred inhabitants and located in a county with more than
+6 fifty thousand but fewer than sixty thousand inhabitants and with
+7 a county seat with more than ten thousand but fewer than twelve
+8 thousand six hundred inhabitants, provided there is a 50/50
+9 state/local match
+10 From General Revenue Fund (1101) .........................................................................$1,000,000
+1 Section 1.415. To the Office of Administration
+2 For the Secretary of State
+3 For the design, renovation, expansion and infrastructure improvements
+4 of a library facility in a census designated place with more than
+5 one thousand one hundred seventy but fewer than one thousand
+6 three hundred inhabitants and partially located in a county with
+
+21
+7 more than thirty thousand but fewer than thirty-five thousand
+8 inhabitants and with a county seat with more than two thousand
+9 but fewer than three thousand eight hundred inhabitants
+10 From General Revenue Fund (1101) .........................................................................$2,000,000
+
+22
+Bill Totals
+General Revenue Fund ...........................................................................................$353,042,192
+Federal Funds .............................................................................................................91,159,575
+Other Funds .......................................................................................................... 94,399,490
+Total .......................................................................................................................$538,601,257
+

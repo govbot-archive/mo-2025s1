@@ -1,0 +1,33 @@
+Title: 
+Official Title: 
+Source: versions - 3299S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+3299S.01I
+SENATE RESOLUTION NO. 3
+NOTICE OF PROPOSED RULE CHANGE
+Notice is hereby given by the Senator from the 1st
+District of the one day notice required by rule of intent
+to put a motion to adopt the following rule change:
+BE IT RESOLVED by the Senate of the One Hundred Third
+General Assembly, First Extraordinary Session, that Senate Rule
+84 be amended to read as follows:
+"Rule 84. The previous question shall be in this form:
+"Shall the main question be now put?". It shall only be
+admitted on written demand of ten senators, and sustained by
+a vote of at least a two-thirds majority of the senators
+elected, and in effect shall be put without debate, and
+bring the senate to direct vote upon a motion to commit, if
+such motion shall have been made; and if this motion does
+not prevail, then upon amendments, and then upon the main
+question. On demand for the previous question, a call of
+the senate shall be in order, but after at least a two-
+thirds majority of the senators elected have sustained such
+a motion, no call shall be in order prior to the decision on
+the main question.".
+1

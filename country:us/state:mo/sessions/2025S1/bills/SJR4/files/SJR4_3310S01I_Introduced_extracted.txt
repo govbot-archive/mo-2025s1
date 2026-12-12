@@ -1,0 +1,132 @@
+Title: 
+Official Title: 
+Source: versions - 3310S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+SENATE JOINT RESOLUTION NO. 4
+103RD GENERA L ASSEMBLY
+INTRODUCED BY SENATOR HUDSON.
+3310S.01I KRISTINA MARTIN, Secretary
+JOINT RESOLUTION
+Submitting to the qualified voters of Missouri, an amendment repealing section 22 of article X of
+the Constitution of Missouri, and adopting one new section in lieu thereof relating to
+taxation.
+Be it resolved by the Senate, the House of Representatives concurring therein:
+1
+That at the next general election to be held in the
+2
+state of Missouri, on Tuesday next following the first Monday
+3
+in November, 2026, or at a special election to be called by
+4
+the governor for that purpose, there is hereby submitted to
+5
+the qualified voters of this state, for adoption or
+6
+rejection, the following amendment to article X of the
+7
+Constitution of the state of Missouri:
+1
+Section A. Section 22, article X, Constitution of
+2
+Missouri, is repealed and one new section adopted in lieu
+3
+thereof, to be known as section 22, to read as follows:
+1
+Section 22. (a) Counties and other political
+2
+subdivisions are hereby prohibited from levying any tax,
+3
+license or fees, not authorized by law, charter or self-
+4
+enforcing provisions of the constitution when this section
+5
+is adopted or from increasing the current levy of an
+6
+existing tax, license or fees, above that current levy
+7
+authorized by law or charter when this section is adopted
+8
+without the approval of the required majority of the
+9
+qualified voters of that county or other political
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SJR 4 2
+10
+subdivision voting thereon. If the definition of the base
+11
+of an existing tax, license or fees, is broadened, the
+12
+maximum authorized current levy of taxation on the new base
+13
+in each county or other political subdivision shall be
+14
+reduced to yield the same estimated gross revenue as on the
+15
+prior base. If the assessed valuation of property as
+16
+finally equalized[, excluding the value of new construction
+17
+and improvements,] increases [by a larger percentage than
+18
+the increase in the general price level] from the previous
+19
+year, the maximum authorized current levy applied thereto in
+20
+each county or other political subdivision shall be reduced
+21
+to yield the same gross revenue [from existing property,
+22
+adjusted for changes in the general price level,] as could
+23
+have been collected at the existing authorized levy on the
+24
+prior assessed value. Notwithstanding any provision of law
+25
+to the contrary, for the purposes of calculating property
+26
+tax levies pursuant to this section, the total assessed
+27
+valuation of a taxing jurisdiction shall include all
+28
+personal property as well as the value of new construction
+29
+and improvements made to real property.
+30
+(b) The limitations of this section shall not apply to
+31
+taxes imposed for the payment of principal and interest on
+32
+bonds or other evidence of indebtedness or for the payment
+33
+of assessments on contract obligations in anticipation of
+34
+which bonds are issued which were authorized prior to the
+35
+effective date of this section. However, the limitations of
+36
+this section shall apply to such taxes if the revenue
+37
+derived from such taxes is used for any purpose other than
+38
+the payment of principal and interest on bonds or other
+39
+evidence of indebtedness or the payment of assessments on
+40
+contract obligations in anticipation of which bonds are
+
+SJR 4 3
+41
+issued which were authorized prior to the effective date of
+42
+this section.
+

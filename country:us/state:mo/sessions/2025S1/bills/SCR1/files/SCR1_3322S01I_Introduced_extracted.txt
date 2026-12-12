@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - 3322S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+SENATE CONCURRENT RESOLUTION NO. 1
+Whereas, Article III, Section 20 of the Missouri
+Constitution provides that "Neither house [of the General
+Assembly] shall, without the consent of the other, adjourn
+for more than ten days at any one time"; and
+Whereas, the Senate will hold session on June 5, 2025,
+and plans to adjourn until June 16, 2025;
+Whereas, the Senate seeks the consent of the House of
+Representatives to adjourn for more than ten days during the
+First Extraordinary Session of the First Regular Session of
+the One Hundred and Third General Assembly as required by
+Article III, Section 20 of the Missouri Constitution; and
+Now, Therefore, Be It Resolved by the members of the
+Missouri Senate, One Hundred and Third General Assembly,
+First Extraordinary Session of the First Regular Session,
+the House of Representatives concurring therein, that the
+Senate shall adjourn until June 16, 2025, and the House of
+Representatives consents to this period of adjournment
+lasting more than ten days.
+1

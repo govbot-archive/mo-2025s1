@@ -1,0 +1,22 @@
+Title: 
+Official Title: 
+Source: versions - 6/4/2025 - SA 3 to SS#2 for SCS S offered & adopted (McCreery)--(3295S08.04S) 6/4/2025 - Adopted
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+3295S08.04S
+SENATE AMENDMENT NO. ___
+Offered by Of
+Amend SS/SCS/Senate Bill No. 3 , Page 17 , Section 100.240 , Line 206 ,
+2 by inserting after all of said line the following:
+3 "8. Notwithstanding any provision of law to the
+4 contrary, contributions received by any committee, as such
+5 terms are defined in section 130.011, may be used for any
+6 reasonable legal fees incurred in defense of a legal
+7 proceeding arising out of the official duties conducted
+8 pursuant to this section by a holder of elective office.".
+1

@@ -1,0 +1,28 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+HOUSE BILL NO. 8
+103RD GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE CUPPS.
+3336H.01I JOSEPHENGLER,ChiefClerk
+AN ACT
+To amend chapter 10, RSMo, by adding thereto one new section relating to official state
+sports.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 10, RSMo, is amended by adding thereto one new section, to be
+2 known as section 10.280, to read as follows:
+10.280. American football and baseball are selected for and shall be known as
+2 the official professional sports of Missouri. Soccer is selected for and shall be known as
+3 the official state sport for children two years of age or older and under seven years of
+4 age, until they are old enough to play American football and baseball.
+✔
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.

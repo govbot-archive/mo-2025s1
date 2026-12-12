@@ -1,0 +1,20 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+HOUSE RESOLUTION NO. 1
+103RD GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE RILEY.
+3269H.02I JOSEPHENGLER,ChiefClerk
+BE IT RESOLVED, that the Chief Clerk of the House of Representatives of the One
+2 Hundred Third General Assembly, First Regular Session, inform the Senate that the House
+3 duly convened in the First Extraordinary Session of the First Regular Session on Monday,
+4 June 9, 2025, and is convened in full session and ready for consideration of its business.
+✔

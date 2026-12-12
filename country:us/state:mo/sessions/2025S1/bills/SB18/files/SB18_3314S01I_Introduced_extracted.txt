@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - 3314S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+SENATE BILL NO. 18
+103RD GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHROER.
+3314S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 10, RSMo, by adding thereto one new section relating to the official professional
+baseball team in Missouri.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1 Section A. Chapter 10, RSMo, is amended by adding thereto
+2 one new section, to be known as section 10.270, to read as
+3 follows:
+1 10.270. The St. Louis Cardinals is selected for and
+2 shall be known as the official professional baseball team of
+3 the state of Missouri. Any other professional baseball team
+4 that is presently in, or may subsequently locate in, the
+5 state of the Missouri shall be rightfully known and
+6 designated as a subpar professional baseball team.
+

@@ -1,0 +1,2390 @@
+Title: 
+Official Title: 
+Source: versions - 3304S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+SENATE BILL NO. 6
+103RD GENERA L ASSEMBLY
+INTRODUCED BY SENATOR SCHROER.
+3304S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To repeal section 137.115, RSMo, section 137.115 as enacted by senate substitute no. 2 for senate
+bill no. 4, one hundred third general assembly, first regular session, and section 137.115
+as truly agreed to and finally passed by the first regular session of the one hundred third
+general assembly in senate substitute no. 2 for senate committee substitute for house
+bill no. 199, and to enact in lieu thereof one new section relating to property taxes.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1
+Section A. Section 137.115, RSMo, section 137.115 as
+2
+enacted by senate substitute no. 2 for senate bill no. 4, one
+3
+hundred third general assembly, first regular session, and
+4
+section 137.115 as truly agreed to and finally passed by the
+5
+first regular session of the one hundred third general assembly
+6
+in senate substitute no. 2 for senate committee substitute for
+7
+house bill no. 199, are repealed and two new sections enacted
+8
+in lieu thereof, to be known as section 137.115, to read as
+9
+follows:
+1
+[137.115. 1. All other laws to the
+2
+contrary notwithstanding, the assessor or the
+3
+assessor's deputies in all counties of this
+4
+state including the City of St. Louis shall
+5
+annually make a list of all real and tangible
+6
+personal property taxable in the assessor's
+7
+city, county, town or district. Except as
+8
+otherwise provided in subsection 3 of this
+9
+section and section 137.078, the assessor shall
+10
+annually assess all personal property at thirty-
+EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted
+and is intended to be omitted in the law.
+
+SB 6 2
+11
+three and one-third percent of its true value in
+12
+money as of January first of each calendar
+13
+year. The assessor shall annually assess all
+14
+real property, including any new construction
+15
+and improvements to real property, and
+16
+possessory interests in real property at the
+17
+percent of its true value in money set in
+18
+subsection 5 of this section. The true value in
+19
+money of any possessory interest in real
+20
+property in subclass (3), where such real
+21
+property is on or lies within the ultimate
+22
+airport boundary as shown by a federal airport
+23
+layout plan, as defined by 14 CFR 151.5, of a
+24
+commercial airport having a FAR Part 139
+25
+certification and owned by a political
+26
+subdivision, shall be the otherwise applicable
+27
+true value in money of any such possessory
+28
+interest in real property, less the total dollar
+29
+amount of costs paid by a party, other than the
+30
+political subdivision, towards any new
+31
+construction or improvements on such real
+32
+property completed after January 1, 2008, and
+33
+which are included in the above-mentioned
+34
+possessory interest, regardless of the year in
+35
+which such costs were incurred or whether such
+36
+costs were considered in any prior year. The
+37
+assessor shall annually assess all real property
+38
+in the following manner: new assessed values
+39
+shall be determined as of January first of each
+40
+odd-numbered year and shall be entered in the
+41
+assessor's books; those same assessed values
+42
+shall apply in the following even-numbered year,
+43
+except for new construction and property
+44
+improvements which shall be valued as though
+45
+they had been completed as of January first of
+46
+the preceding odd-numbered year. The assessor
+47
+may call at the office, place of doing business,
+48
+or residence of each person required by this
+49
+chapter to list property, and require the person
+50
+to make a correct statement of all taxable
+51
+tangible personal property owned by the person
+52
+or under his or her care, charge or management,
+53
+taxable in the county. On or before January
+54
+first of each even-numbered year, the assessor
+
+SB 6 3
+55
+shall prepare and submit a two-year assessment
+56
+maintenance plan to the county governing body
+57
+and the state tax commission for their
+58
+respective approval or modification. The county
+59
+governing body shall approve and forward such
+60
+plan or its alternative to the plan to the state
+61
+tax commission by February first. If the county
+62
+governing body fails to forward the plan or its
+63
+alternative to the plan to the state tax
+64
+commission by February first, the assessor's
+65
+plan shall be considered approved by the county
+66
+governing body. If the state tax commission
+67
+fails to approve a plan and if the state tax
+68
+commission and the assessor and the governing
+69
+body of the county involved are unable to
+70
+resolve the differences, in order to receive
+71
+state cost-share funds outlined in section
+72
+137.750, the county or the assessor shall
+73
+petition the administrative hearing commission,
+74
+by May first, to decide all matters in dispute
+75
+regarding the assessment maintenance plan. Upon
+76
+agreement of the parties, the matter may be
+77
+stayed while the parties proceed with mediation
+78
+or arbitration upon terms agreed to by the
+79
+parties. The final decision of the
+80
+administrative hearing commission shall be
+81
+subject to judicial review in the circuit court
+82
+of the county involved. In the event a
+83
+valuation of subclass (1) real property within
+84
+any county with a charter form of government, or
+85
+within a city not within a county, is made by a
+86
+computer, computer-assisted method or a computer
+87
+program, the burden of proof, supported by
+88
+clear, convincing and cogent evidence to sustain
+89
+such valuation, shall be on the assessor at any
+90
+hearing or appeal. In any such county, unless
+91
+the assessor proves otherwise, there shall be a
+92
+presumption that the assessment was made by a
+93
+computer, computer-assisted method or a computer
+94
+program. Such evidence shall include, but shall
+95
+not be limited to, the following:
+96
+(1) The findings of the assessor based on
+97
+an appraisal of the property by generally
+98
+accepted appraisal techniques; and
+
+SB 6 4
+99
+(2) The purchase prices from sales of at
+100
+least three comparable properties and the
+101
+address or location thereof. As used in this
+102
+subdivision, the word "comparable" means that:
+103
+(a) Such sale was closed at a date
+104
+relevant to the property valuation; and
+105
+(b) Such properties are not more than one
+106
+mile from the site of the disputed property,
+107
+except where no similar properties exist within
+108
+one mile of the disputed property, the nearest
+109
+comparable property shall be used. Such
+110
+property shall be within five hundred square
+111
+feet in size of the disputed property, and
+112
+resemble the disputed property in age, floor
+113
+plan, number of rooms, and other relevant
+114
+characteristics.
+115
+2. Assessors in each county of this state
+116
+and the City of St. Louis may send personal
+117
+property assessment forms through the mail.
+118
+3. The following items of personal
+119
+property shall each constitute separate
+120
+subclasses of tangible personal property and
+121
+shall be assessed and valued for the purposes of
+122
+taxation at the following percentages of their
+123
+true value in money:
+124
+(1) Grain and other agricultural crops in
+125
+an unmanufactured condition, one-half of one
+126
+percent;
+127
+(2) Livestock, twelve percent;
+128
+(3) Farm machinery, twelve percent;
+129
+(4) Motor vehicles which are eligible for
+130
+registration as and are registered as historic
+131
+motor vehicles pursuant to section 301.131 and
+132
+aircraft which are at least twenty-five years
+133
+old and which are used solely for noncommercial
+134
+purposes and are operated less than two hundred
+135
+hours per year or aircraft that are home built
+136
+from a kit, five percent;
+137
+(5) Poultry, twelve percent; [and]
+138
+(6) Tools and equipment used for pollution
+139
+control and tools and equipment used in
+140
+retooling for the purpose of introducing new
+141
+product lines or used for making improvements to
+142
+existing products by any company which is
+
+SB 6 5
+143
+located in a state enterprise zone and which is
+144
+identified by any standard industrial
+145
+classification number cited in subdivision (7)
+146
+of section 135.200, twenty-five percent; and
+147
+(7) Solar panels, racking systems,
+148
+inverters, and related solar equipment,
+149
+components, materials, and supplies installed in
+150
+connection with solar photovoltaic energy
+151
+systems, as described in subdivision (46) of
+152
+subsection 2 of section 144.030, that were
+153
+constructed and producing solar energy prior to
+154
+August 9, 2022, five percent.
+155
+4. The person listing the property shall
+156
+enter a true and correct statement of the
+157
+property, in a printed blank prepared for that
+158
+purpose. The statement, after being filled out,
+159
+shall be signed and either affirmed or sworn to
+160
+as provided in section 137.155. The list shall
+161
+then be delivered to the assessor.
+162
+5. (1) All subclasses of real property,
+163
+as such subclasses are established in Section
+164
+4(b) of Article X of the Missouri Constitution
+165
+and defined in section 137.016, shall be
+166
+assessed at the following percentages of true
+167
+value:
+168
+(a) For real property in subclass (1),
+169
+nineteen percent;
+170
+(b) For real property in subclass (2),
+171
+twelve percent; and
+172
+(c) For real property in subclass (3),
+173
+thirty-two percent.
+174
+(2) A taxpayer may apply to the county
+175
+assessor, or, if not located within a county,
+176
+then the assessor of such city, for the
+177
+reclassification of such taxpayer's real
+178
+property if the use or purpose of such real
+179
+property is changed after such property is
+180
+assessed under the provisions of this chapter.
+181
+If the assessor determines that such property
+182
+shall be reclassified, he or she shall determine
+183
+the assessment under this subsection based on
+184
+the percentage of the tax year that such
+185
+property was classified in each
+186
+subclassification.
+
+SB 6 6
+187
+6. Manufactured homes, as defined in
+188
+section 700.010, which are actually used as
+189
+dwelling units shall be assessed at the same
+190
+percentage of true value as residential real
+191
+property for the purpose of taxation. The
+192
+percentage of assessment of true value for such
+193
+manufactured homes shall be the same as for
+194
+residential real property. If the county
+195
+collector cannot identify or find the
+196
+manufactured home when attempting to attach the
+197
+manufactured home for payment of taxes owed by
+198
+the manufactured home owner, the county
+199
+collector may request the county commission to
+200
+have the manufactured home removed from the tax
+201
+books, and such request shall be granted within
+202
+thirty days after the request is made; however,
+203
+the removal from the tax books does not remove
+204
+the tax lien on the manufactured home if it is
+205
+later identified or found. For purposes of this
+206
+section, a manufactured home located in a
+207
+manufactured home rental park, rental community
+208
+or on real estate not owned by the manufactured
+209
+home owner shall be considered personal
+210
+property. For purposes of this section, a
+211
+manufactured home located on real estate owned
+212
+by the manufactured home owner may be considered
+213
+real property.
+214
+7. Each manufactured home assessed shall
+215
+be considered a parcel for the purpose of
+216
+reimbursement pursuant to section 137.750,
+217
+unless the manufactured home is deemed to be
+218
+real estate as defined in subsection 7 of
+219
+section 442.015 and assessed as a realty
+220
+improvement to the existing real estate parcel.
+221
+8. Any amount of tax due and owing based
+222
+on the assessment of a manufactured home shall
+223
+be included on the personal property tax
+224
+statement of the manufactured home owner unless
+225
+the manufactured home is deemed to be real
+226
+estate as defined in subsection 7 of section
+227
+442.015, in which case the amount of tax due and
+228
+owing on the assessment of the manufactured home
+229
+as a realty improvement to the existing real
+
+SB 6 7
+230
+estate parcel shall be included on the real
+231
+property tax statement of the real estate owner.
+232
+9. The assessor of each county and each
+233
+city not within a county shall use the trade-in
+234
+value published in the October issue of the
+235
+National Automobile Dealers' Association
+236
+Official Used Car Guide, or its successor
+237
+publication, as the recommended guide of
+238
+information for determining the true value of
+239
+motor vehicles described in such publication.
+240
+The assessor shall not use a value that is
+241
+greater than the average trade-in value in
+242
+determining the true value of the motor vehicle
+243
+without performing a physical inspection of the
+244
+motor vehicle. For vehicles two years old or
+245
+newer from a vehicle's model year, the assessor
+246
+may use a value other than average without
+247
+performing a physical inspection of the motor
+248
+vehicle. In the absence of a listing for a
+249
+particular motor vehicle in such publication,
+250
+the assessor shall use such information or
+251
+publications which in the assessor's judgment
+252
+will fairly estimate the true value in money of
+253
+the motor vehicle.
+254
+10. Before the assessor may increase the
+255
+assessed valuation of any parcel of subclass (1)
+256
+real property by more than fifteen percent since
+257
+the last assessment, excluding increases due to
+258
+new construction or improvements, the assessor
+259
+shall conduct a physical inspection of such
+260
+property.
+261
+11. If a physical inspection is required,
+262
+pursuant to subsection 10 of this section, the
+263
+assessor shall notify the property owner of that
+264
+fact in writing and shall provide the owner
+265
+clear written notice of the owner's rights
+266
+relating to the physical inspection. If a
+267
+physical inspection is required, the property
+268
+owner may request that an interior inspection be
+269
+performed during the physical inspection. The
+270
+owner shall have no less than thirty days to
+271
+notify the assessor of a request for an interior
+272
+physical inspection.
+
+SB 6 8
+273
+12. A physical inspection, as required by
+274
+subsection 10 of this section, shall include,
+275
+but not be limited to, an on-site personal
+276
+observation and review of all exterior portions
+277
+of the land and any buildings and improvements
+278
+to which the inspector has or may reasonably and
+279
+lawfully gain external access, and shall include
+280
+an observation and review of the interior of any
+281
+buildings or improvements on the property upon
+282
+the timely request of the owner pursuant to
+283
+subsection 11 of this section. Mere observation
+284
+of the property via a drive-by inspection or the
+285
+like shall not be considered sufficient to
+286
+constitute a physical inspection as required by
+287
+this section.
+288
+13. A county or city collector may accept
+289
+credit cards as proper form of payment of
+290
+outstanding property tax or license due. No
+291
+county or city collector may charge surcharge
+292
+for payment by credit card which exceeds the fee
+293
+or surcharge charged by the credit card bank,
+294
+processor, or issuer for its service. A county
+295
+or city collector may accept payment by
+296
+electronic transfers of funds in payment of any
+297
+tax or license and charge the person making such
+298
+payment a fee equal to the fee charged the
+299
+county by the bank, processor, or issuer of such
+300
+electronic payment.
+301
+14. Any county or city not within a county
+302
+in this state may, by an affirmative vote of the
+303
+governing body of such county, opt out of the
+304
+provisions of this section and sections 137.073,
+305
+138.060, and 138.100 as enacted by house bill
+306
+no. 1150 of the ninety-first general assembly,
+307
+second regular session and section 137.073 as
+308
+modified by house committee substitute for
+309
+senate substitute for senate committee
+310
+substitute for senate bill no. 960, ninety-
+311
+second general assembly, second regular session,
+312
+for the next year of the general reassessment,
+313
+prior to January first of any year. No county
+314
+or city not within a county shall exercise this
+315
+opt-out provision after implementing the
+316
+provisions of this section and sections 137.073,
+
+SB 6 9
+317
+138.060, and 138.100 as enacted by house bill
+318
+no. 1150 of the ninety-first general assembly,
+319
+second regular session and section 137.073 as
+320
+modified by house committee substitute for
+321
+senate substitute for senate committee
+322
+substitute for senate bill no. 960, ninety-
+323
+second general assembly, second regular session,
+324
+in a year of general reassessment. For the
+325
+purposes of applying the provisions of this
+326
+subsection, a political subdivision contained
+327
+within two or more counties where at least one
+328
+of such counties has opted out and at least one
+329
+of such counties has not opted out shall
+330
+calculate a single tax rate as in effect prior
+331
+to the enactment of house bill no. 1150 of the
+332
+ninety-first general assembly, second regular
+333
+session. A governing body of a city not within
+334
+a county or a county that has opted out under
+335
+the provisions of this subsection may choose to
+336
+implement the provisions of this section and
+337
+sections 137.073, 138.060, and 138.100 as
+338
+enacted by house bill no. 1150 of the ninety-
+339
+first general assembly, second regular session,
+340
+and section 137.073 as modified by house
+341
+committee substitute for senate substitute for
+342
+senate committee substitute for senate bill no.
+343
+960, ninety-second general assembly, second
+344
+regular session, for the next year of general
+345
+reassessment, by an affirmative vote of the
+346
+governing body prior to December thirty-first of
+347
+any year.
+348
+15. The governing body of any city of the
+349
+third classification with more than twenty-six
+350
+thousand three hundred but fewer than twenty-six
+351
+thousand seven hundred inhabitants located in
+352
+any county that has exercised its authority to
+353
+opt out under subsection 14 of this section may
+354
+levy separate and differing tax rates for real
+355
+and personal property only if such city bills
+356
+and collects its own property taxes or satisfies
+357
+the entire cost of the billing and collection of
+358
+such separate and differing tax rates. Such
+359
+separate and differing rates shall not exceed
+360
+such city's tax rate ceiling.
+
+SB 6 10
+361
+16. Any portion of real property that is
+362
+available as reserve for strip, surface, or coal
+363
+mining for minerals for purposes of excavation
+364
+for future use or sale to others that has not
+365
+been bonded and permitted under chapter 444
+366
+shall be assessed based upon how the real
+367
+property is currently being used. Any
+368
+information provided to a county assessor, state
+369
+tax commission, state agency, or political
+370
+subdivision responsible for the administration
+371
+of tax policies shall, in the performance of its
+372
+duties, make available all books, records, and
+373
+information requested, except such books,
+374
+records, and information as are by law declared
+375
+confidential in nature, including individually
+376
+identifiable information regarding a specific
+377
+taxpayer or taxpayer's mine property. For
+378
+purposes of this subsection, "mine property"
+379
+shall mean all real property that is in use or
+380
+readily available as a reserve for strip,
+381
+surface, or coal mining for minerals for
+382
+purposes of excavation for current or future use
+383
+or sale to others that has been bonded and
+384
+permitted under chapter 444.]
+1
+[137.115. 1. All other laws to the
+2
+contrary notwithstanding, the assessor or the
+3
+assessor's deputies in all counties of this
+4
+state including the City of St. Louis shall
+5
+annually make a list of all real and tangible
+6
+personal property taxable in the assessor's
+7
+city, county, town or district. Except as
+8
+otherwise provided in subsection 3 of this
+9
+section and section 137.078, the assessor shall
+10
+annually assess all personal property at thirty-
+11
+three and one-third percent of its true value in
+12
+money as of January first of each calendar
+13
+year. The assessor shall annually assess all
+14
+real property, including any new construction
+15
+and improvements to real property, and
+16
+possessory interests in real property at the
+17
+percent of its true value in money set in
+18
+subsection 5 of this section. The true value in
+19
+money of any possessory interest in real
+
+SB 6 11
+20
+property in subclass (3), where such real
+21
+property is on or lies within the ultimate
+22
+airport boundary as shown by a federal airport
+23
+layout plan, as defined by 14 CFR 151.5, of a
+24
+commercial airport having a FAR Part 139
+25
+certification and owned by a political
+26
+subdivision, shall be the otherwise applicable
+27
+true value in money of any such possessory
+28
+interest in real property, less the total dollar
+29
+amount of costs paid by a party, other than the
+30
+political subdivision, towards any new
+31
+construction or improvements on such real
+32
+property completed after January 1, 2008, and
+33
+which are included in the above-mentioned
+34
+possessory interest, regardless of the year in
+35
+which such costs were incurred or whether such
+36
+costs were considered in any prior year. The
+37
+assessor shall annually assess all real property
+38
+in the following manner: new assessed values
+39
+shall be determined as of January first of each
+40
+odd-numbered year and shall be entered in the
+41
+assessor's books; those same assessed values
+42
+shall apply in the following even-numbered year,
+43
+except for new construction and property
+44
+improvements which shall be valued as though
+45
+they had been completed as of January first of
+46
+the preceding odd-numbered year. The assessor
+47
+may call at the office, place of doing business,
+48
+or residence of each person required by this
+49
+chapter to list property, and require the person
+50
+to make a correct statement of all taxable
+51
+tangible personal property owned by the person
+52
+or under his or her care, charge or management,
+53
+taxable in the county. On or before January
+54
+first of each even-numbered year, the assessor
+55
+shall prepare and submit a two-year assessment
+56
+maintenance plan to the county governing body
+57
+and the state tax commission for their
+58
+respective approval or modification. The county
+59
+governing body shall approve and forward such
+60
+plan or its alternative to the plan to the state
+61
+tax commission by February first. If the county
+62
+governing body fails to forward the plan or its
+63
+alternative to the plan to the state tax
+
+SB 6 12
+64
+commission by February first, the assessor's
+65
+plan shall be considered approved by the county
+66
+governing body. If the state tax commission
+67
+fails to approve a plan and if the state tax
+68
+commission and the assessor and the governing
+69
+body of the county involved are unable to
+70
+resolve the differences, in order to receive
+71
+state cost-share funds outlined in section
+72
+137.750, the county or the assessor shall
+73
+petition the administrative hearing commission,
+74
+by May first, to decide all matters in dispute
+75
+regarding the assessment maintenance plan. Upon
+76
+agreement of the parties, the matter may be
+77
+stayed while the parties proceed with mediation
+78
+or arbitration upon terms agreed to by the
+79
+parties. The final decision of the
+80
+administrative hearing commission shall be
+81
+subject to judicial review in the circuit court
+82
+of the county involved. In the event a
+83
+valuation of subclass (1) real property within
+84
+any county with a charter form of government, or
+85
+within a city not within a county, is made by a
+86
+computer, computer-assisted method or a computer
+87
+program, the burden of proof, supported by
+88
+clear, convincing and cogent evidence to sustain
+89
+such valuation, shall be on the assessor at any
+90
+hearing or appeal. In any such county, unless
+91
+the assessor proves otherwise, there shall be a
+92
+presumption that the assessment was made by a
+93
+computer, computer-assisted method or a computer
+94
+program. Such evidence shall include, but shall
+95
+not be limited to, the following:
+96
+(1) The findings of the assessor based on
+97
+an appraisal of the property by generally
+98
+accepted appraisal techniques; and
+99
+(2) The purchase prices from sales of at
+100
+least three comparable properties and the
+101
+address or location thereof. As used in this
+102
+subdivision, the word "comparable" means that:
+103
+(a) Such sale was closed at a date
+104
+relevant to the property valuation; and
+105
+(b) Such properties are not more than one
+106
+mile from the site of the disputed property,
+107
+except where no similar properties exist within
+
+SB 6 13
+108
+one mile of the disputed property, the nearest
+109
+comparable property shall be used. Such
+110
+property shall be within five hundred square
+111
+feet in size of the disputed property, and
+112
+resemble the disputed property in age, floor
+113
+plan, number of rooms, and other relevant
+114
+characteristics.
+115
+2. Assessors in each county of this state
+116
+and the City of St. Louis may send personal
+117
+property assessment forms through the mail.
+118
+3. The following items of personal
+119
+property shall each constitute separate
+120
+subclasses of tangible personal property and
+121
+shall be assessed and valued for the purposes of
+122
+taxation at the following percentages of their
+123
+true value in money:
+124
+(1) Grain and other agricultural crops in
+125
+an unmanufactured condition, one-half of one
+126
+percent;
+127
+(2) Livestock, twelve percent;
+128
+(3) Farm machinery, twelve percent;
+129
+(4) Motor vehicles which are eligible for
+130
+registration as and are registered as historic
+131
+motor vehicles pursuant to section 301.131 and
+132
+aircraft which are at least twenty-five years
+133
+old and which are used solely for noncommercial
+134
+purposes and are operated less than two hundred
+135
+hours per year or aircraft that are home built
+136
+from a kit, five percent;
+137
+(5) Poultry, twelve percent; and
+138
+(6) Tools and equipment used for pollution
+139
+control and tools and equipment used in
+140
+retooling for the purpose of introducing new
+141
+product lines or used for making improvements to
+142
+existing products by any company which is
+143
+located in a state enterprise zone and which is
+144
+identified by any standard industrial
+145
+classification number cited in subdivision (7)
+146
+of section 135.200, twenty-five percent.
+147
+4. The person listing the property shall
+148
+enter a true and correct statement of the
+149
+property, in a printed blank prepared for that
+150
+purpose. The statement, after being filled out,
+151
+shall be signed and either affirmed or sworn to
+
+SB 6 14
+152
+as provided in section 137.155. The list shall
+153
+then be delivered to the assessor.
+154
+5. (1) All subclasses of real property,
+155
+as such subclasses are established in Section
+156
+4(b) of Article X of the Missouri Constitution
+157
+and defined in section 137.016, shall be
+158
+assessed at the following percentages of true
+159
+value:
+160
+(a) For real property in subclass (1),
+161
+nineteen percent;
+162
+(b) For real property in subclass (2),
+163
+twelve percent; and
+164
+(c) For real property in subclass (3),
+165
+thirty-two percent.
+166
+(2) A taxpayer may apply to the county
+167
+assessor, or, if not located within a county,
+168
+then the assessor of such city, for the
+169
+reclassification of such taxpayer's real
+170
+property if the use or purpose of such real
+171
+property is changed after such property is
+172
+assessed under the provisions of this chapter.
+173
+If the assessor determines that such property
+174
+shall be reclassified, he or she shall determine
+175
+the assessment under this subsection based on
+176
+the percentage of the tax year that such
+177
+property was classified in each
+178
+subclassification.
+179
+6. Manufactured homes, as defined in
+180
+section 700.010, which are actually used as
+181
+dwelling units shall be assessed at the same
+182
+percentage of true value as residential real
+183
+property for the purpose of taxation. The
+184
+percentage of assessment of true value for such
+185
+manufactured homes shall be the same as for
+186
+residential real property. If the county
+187
+collector cannot identify or find the
+188
+manufactured home when attempting to attach the
+189
+manufactured home for payment of taxes owed by
+190
+the manufactured home owner, the county
+191
+collector may request the county commission to
+192
+have the manufactured home removed from the tax
+193
+books, and such request shall be granted within
+194
+thirty days after the request is made; however,
+195
+the removal from the tax books does not remove
+
+SB 6 15
+196
+the tax lien on the manufactured home if it is
+197
+later identified or found. For purposes of this
+198
+section, a manufactured home located in a
+199
+manufactured home rental park, rental community
+200
+or on real estate not owned by the manufactured
+201
+home owner shall be considered personal
+202
+property. For purposes of this section, a
+203
+manufactured home located on real estate owned
+204
+by the manufactured home owner may be considered
+205
+real property.
+206
+7. Each manufactured home assessed shall
+207
+be considered a parcel for the purpose of
+208
+reimbursement pursuant to section 137.750,
+209
+unless the manufactured home is deemed to be
+210
+real estate as defined in subsection 7 of
+211
+section 442.015 and assessed as a realty
+212
+improvement to the existing real estate parcel.
+213
+8. Any amount of tax due and owing based
+214
+on the assessment of a manufactured home shall
+215
+be included on the personal property tax
+216
+statement of the manufactured home owner unless
+217
+the manufactured home is deemed to be real
+218
+estate as defined in subsection 7 of section
+219
+442.015, in which case the amount of tax due and
+220
+owing on the assessment of the manufactured home
+221
+as a realty improvement to the existing real
+222
+estate parcel shall be included on the real
+223
+property tax statement of the real estate owner.
+224
+9. The assessor of each county and each
+225
+city not within a county shall use [the trade-in
+226
+value published in the October issue of] a
+227
+nationally recognized automotive trade
+228
+publication such as the National Automobile
+229
+Dealers' Association Official Used Car Guide,
+230
+[or its successor publication,] Kelley Blue
+231
+Book, Edmunds, or other similar publication as
+232
+the recommended guide of information for
+233
+determining the true value of motor vehicles
+234
+described in such publication. The state tax
+235
+commission shall select and make available to
+236
+all assessors which publication shall be used.
+237
+The assessor of each county and each city not
+238
+within a county shall use the trade-in value
+239
+published in the current October issue of the
+
+SB 6 16
+240
+publication selected by the state tax
+241
+commission. The assessor shall not use a value
+242
+that is greater than the average trade-in value
+243
+in determining the true value of the motor
+244
+vehicle without performing a physical inspection
+245
+of the motor vehicle. For vehicles two years
+246
+old or newer from a vehicle's model year, the
+247
+assessor may use a value other than average
+248
+without performing a physical inspection of the
+249
+motor vehicle. In the absence of a listing for
+250
+a particular motor vehicle in such publication,
+251
+the assessor shall use such information or
+252
+publications [which] that, in the assessor's
+253
+judgment will fairly estimate the true value in
+254
+money of the motor vehicle. For motor vehicles
+255
+with a true value of less than fifty thousand
+256
+dollars as of January 1, 2025, the assessor
+257
+shall not assess such motor vehicle for an
+258
+amount greater than such motor vehicle was
+259
+assessed in the previous year, provided that
+260
+such motor vehicle was properly assessed in the
+261
+previous year.
+262
+10. Before the assessor may increase the
+263
+assessed valuation of any parcel of subclass (1)
+264
+real property by more than fifteen percent since
+265
+the last assessment, excluding increases due to
+266
+new construction or improvements, the assessor
+267
+shall conduct a physical inspection of such
+268
+property.
+269
+11. If a physical inspection is required,
+270
+pursuant to subsection 10 of this section, the
+271
+assessor shall notify the property owner of that
+272
+fact in writing and shall provide the owner
+273
+clear written notice of the owner's rights
+274
+relating to the physical inspection. If a
+275
+physical inspection is required, the property
+276
+owner may request that an interior inspection be
+277
+performed during the physical inspection. The
+278
+owner shall have no less than thirty days to
+279
+notify the assessor of a request for an interior
+280
+physical inspection.
+281
+12. A physical inspection, as required by
+282
+subsection 10 of this section, shall include,
+283
+but not be limited to, an on-site personal
+
+SB 6 17
+284
+observation and review of all exterior portions
+285
+of the land and any buildings and improvements
+286
+to which the inspector has or may reasonably and
+287
+lawfully gain external access, and shall include
+288
+an observation and review of the interior of any
+289
+buildings or improvements on the property upon
+290
+the timely request of the owner pursuant to
+291
+subsection 11 of this section. Mere observation
+292
+of the property via a drive-by inspection or the
+293
+like shall not be considered sufficient to
+294
+constitute a physical inspection as required by
+295
+this section.
+296
+13. A county or city collector may accept
+297
+credit cards as proper form of payment of
+298
+outstanding property tax or license due. No
+299
+county or city collector may charge surcharge
+300
+for payment by credit card which exceeds the fee
+301
+or surcharge charged by the credit card bank,
+302
+processor, or issuer for its service. A county
+303
+or city collector may accept payment by
+304
+electronic transfers of funds in payment of any
+305
+tax or license and charge the person making such
+306
+payment a fee equal to the fee charged the
+307
+county by the bank, processor, or issuer of such
+308
+electronic payment.
+309
+14. Any county or city not within a county
+310
+in this state may, by an affirmative vote of the
+311
+governing body of such county, opt out of the
+312
+provisions of this section and sections 137.073,
+313
+138.060, and 138.100 as enacted by house bill
+314
+no. 1150 of the ninety-first general assembly,
+315
+second regular session and section 137.073 as
+316
+modified by house committee substitute for
+317
+senate substitute for senate committee
+318
+substitute for senate bill no. 960, ninety-
+319
+second general assembly, second regular session,
+320
+for the next year of the general reassessment,
+321
+prior to January first of any year. No county
+322
+or city not within a county shall exercise this
+323
+opt-out provision after implementing the
+324
+provisions of this section and sections 137.073,
+325
+138.060, and 138.100 as enacted by house bill
+326
+no. 1150 of the ninety-first general assembly,
+327
+second regular session and section 137.073 as
+
+SB 6 18
+328
+modified by house committee substitute for
+329
+senate substitute for senate committee
+330
+substitute for senate bill no. 960, ninety-
+331
+second general assembly, second regular session,
+332
+in a year of general reassessment. For the
+333
+purposes of applying the provisions of this
+334
+subsection, a political subdivision contained
+335
+within two or more counties where at least one
+336
+of such counties has opted out and at least one
+337
+of such counties has not opted out shall
+338
+calculate a single tax rate as in effect prior
+339
+to the enactment of house bill no. 1150 of the
+340
+ninety-first general assembly, second regular
+341
+session. A governing body of a city not within
+342
+a county or a county that has opted out under
+343
+the provisions of this subsection may choose to
+344
+implement the provisions of this section and
+345
+sections 137.073, 138.060, and 138.100 as
+346
+enacted by house bill no. 1150 of the ninety-
+347
+first general assembly, second regular session,
+348
+and section 137.073 as modified by house
+349
+committee substitute for senate substitute for
+350
+senate committee substitute for senate bill no.
+351
+960, ninety-second general assembly, second
+352
+regular session, for the next year of general
+353
+reassessment, by an affirmative vote of the
+354
+governing body prior to December thirty-first of
+355
+any year.
+356
+15. The governing body of any city of the
+357
+third classification with more than twenty-six
+358
+thousand three hundred but fewer than twenty-six
+359
+thousand seven hundred inhabitants located in
+360
+any county that has exercised its authority to
+361
+opt out under subsection 14 of this section may
+362
+levy separate and differing tax rates for real
+363
+and personal property only if such city bills
+364
+and collects its own property taxes or satisfies
+365
+the entire cost of the billing and collection of
+366
+such separate and differing tax rates. Such
+367
+separate and differing rates shall not exceed
+368
+such city's tax rate ceiling.
+369
+16. Any portion of real property that is
+370
+available as reserve for strip, surface, or coal
+371
+mining for minerals for purposes of excavation
+
+SB 6 19
+372
+for future use or sale to others that has not
+373
+been bonded and permitted under chapter 444
+374
+shall be assessed based upon how the real
+375
+property is currently being used. Any
+376
+information provided to a county assessor, state
+377
+tax commission, state agency, or political
+378
+subdivision responsible for the administration
+379
+of tax policies shall, in the performance of its
+380
+duties, make available all books, records, and
+381
+information requested, except such books,
+382
+records, and information as are by law declared
+383
+confidential in nature, including individually
+384
+identifiable information regarding a specific
+385
+taxpayer or taxpayer's mine property. For
+386
+purposes of this subsection, "mine property"
+387
+shall mean all real property that is in use or
+388
+readily available as a reserve for strip,
+389
+surface, or coal mining for minerals for
+390
+purposes of excavation for current or future use
+391
+or sale to others that has been bonded and
+392
+permitted under chapter 444.]
+1
+137.115. 1. All other laws to the contrary
+2
+notwithstanding, the assessor or the assessor's deputies in
+3
+all counties of this state including the City of St. Louis
+4
+shall annually make a list of all real and tangible personal
+5
+property taxable in the assessor's city, county, town or
+6
+district. Except as otherwise provided in subsection 3 of
+7
+this section and section 137.078, the assessor shall
+8
+annually assess all personal property at thirty-three and
+9
+one-third percent of its true value in money as of January
+10
+first of each calendar year. Beginning January 1, 2026, all
+11
+personal property shall be annually assessed at a percent of
+12
+its true value in money as of January first of each calendar
+13
+year as follows:
+14
+(1) A political subdivision shall annually reduce the
+15
+percentage of true value in money at which personal property
+16
+is assessed pursuant to this subsection such that the amount
+
+SB 6 20
+17
+by which the revenue generated by taxes levied on such
+18
+personal property is substantially equal to one hundred
+19
+percent of the growth in revenue generated by real property
+20
+assessment growth. Annual reductions shall be made pursuant
+21
+to this subdivision until December 31, 2074. Thereafter,
+22
+the percentage of true value in money at which personal
+23
+property is assessed shall be equal to the percentage in
+24
+effect on December 31, 2074;
+25
+(2) The provisions of subdivision (1) of this
+26
+subsection shall not be construed to relieve a political
+27
+subdivision from adjustments to property tax levies as
+28
+required by section 137.073;
+29
+(3) For the purposes of subdivision (1) of this
+30
+subsection, "real property assessment growth" shall mean the
+31
+growth in revenue from increases in the total assessed
+32
+valuation of all real property in a political subdivision
+33
+over the revenue generated from the assessed valuation of
+34
+such real property from the previous calendar year. Real
+35
+property assessment growth shall not include any revenue in
+36
+excess of the percent increase in the consumer price index,
+37
+as described in subsection 2 of section 137.073;
+38
+(4) Notwithstanding the provisions of subdivisions (1)
+39
+to (3) of this subsection to the contrary, for the purposes
+40
+of the tax levied pursuant to Article III, Section 38(b) of
+41
+the Missouri Constitution, all personal property shall be
+42
+assessed at thirty-three and one-third percent of its true
+43
+value in money as of January first of each calendar year;
+44
+(5) Subject to appropriations, a political subdivision
+45
+that receives total real and personal property tax revenues
+46
+below the allowable amount for such political subdivision in
+47
+such calendar year due to the provisions of subdivisions (1)
+48
+to (4) of this subsection shall receive reimbursement from
+
+SB 6 21
+49
+the state in an amount equal to the amount that such
+50
+revenues are below the total allowable amount of property
+51
+tax revenues for such political subdivision in such calendar
+52
+year.
+53
+2. The assessor shall annually assess all real
+54
+property, including any new construction and improvements to
+55
+real property, and possessory interests in real property at
+56
+the percent of its true value in money set in subsection [5]
+57
+6 of this section. The true value in money of any
+58
+possessory interest in real property in subclass (3), where
+59
+such real property is on or lies within the ultimate airport
+60
+boundary as shown by a federal airport layout plan, as
+61
+defined by 14 CFR 151.5, of a commercial airport having a
+62
+FAR Part 139 certification and owned by a political
+63
+subdivision, shall be the otherwise applicable true value in
+64
+money of any such possessory interest in real property, less
+65
+the total dollar amount of costs paid by a party, other than
+66
+the political subdivision, towards any new construction or
+67
+improvements on such real property completed after January
+68
+1, 2008, and which are included in the above-mentioned
+69
+possessory interest, regardless of the year in which such
+70
+costs were incurred or whether such costs were considered in
+71
+any prior year. The assessor shall annually assess all real
+72
+property in the following manner: new assessed values shall
+73
+be determined as of January first of each odd-numbered year
+74
+and shall be entered in the assessor's books; those same
+75
+assessed values shall apply in the following even-numbered
+76
+year, except for new construction and property improvements
+77
+which shall be valued as though they had been completed as
+78
+of January first of the preceding odd-numbered year. The
+79
+assessor may call at the office, place of doing business, or
+80
+residence of each person required by this chapter to list
+
+SB 6 22
+81
+property, and require the person to make a correct statement
+82
+of all taxable tangible personal property owned by the
+83
+person or under his or her care, charge or management,
+84
+taxable in the county. On or before January first of each
+85
+even-numbered year, the assessor shall prepare and submit a
+86
+two-year assessment maintenance plan to the county governing
+87
+body and the state tax commission for their respective
+88
+approval or modification. The county governing body shall
+89
+approve and forward such plan or its alternative to the plan
+90
+to the state tax commission by February first. If the
+91
+county governing body fails to forward the plan or its
+92
+alternative to the plan to the state tax commission by
+93
+February first, the assessor's plan shall be considered
+94
+approved by the county governing body. If the state tax
+95
+commission fails to approve a plan and if the state tax
+96
+commission and the assessor and the governing body of the
+97
+county involved are unable to resolve the differences, in
+98
+order to receive state cost-share funds outlined in section
+99
+137.750, the county or the assessor shall petition the
+100
+administrative hearing commission, by May first, to decide
+101
+all matters in dispute regarding the assessment maintenance
+102
+plan. Upon agreement of the parties, the matter may be
+103
+stayed while the parties proceed with mediation or
+104
+arbitration upon terms agreed to by the parties. The final
+105
+decision of the administrative hearing commission shall be
+106
+subject to judicial review in the circuit court of the
+107
+county involved. In the event a valuation of subclass (1)
+108
+real property within any county with a charter form of
+109
+government, or within a city not within a county, is made by
+110
+a computer, computer-assisted method or a computer program,
+111
+the burden of proof, supported by clear, convincing and
+112
+cogent evidence to sustain such valuation, shall be on the
+
+SB 6 23
+113
+assessor at any hearing or appeal. In any such county,
+114
+unless the assessor proves otherwise, there shall be a
+115
+presumption that the assessment was made by a computer,
+116
+computer-assisted method or a computer program. Such
+117
+evidence shall include, but shall not be limited to, the
+118
+following:
+119
+(1) The findings of the assessor based on an appraisal
+120
+of the property by generally accepted appraisal techniques;
+121
+and
+122
+(2) The purchase prices from sales of at least three
+123
+comparable properties and the address or location thereof.
+124
+As used in this subdivision, the word "comparable" means
+125
+that:
+126
+(a) Such sale was closed at a date relevant to the
+127
+property valuation; and
+128
+(b) Such properties are not more than one mile from
+129
+the site of the disputed property, except where no similar
+130
+properties exist within one mile of the disputed property,
+131
+the nearest comparable property shall be used. Such
+132
+property shall be within five hundred square feet in size of
+133
+the disputed property, and resemble the disputed property in
+134
+age, floor plan, number of rooms, and other relevant
+135
+characteristics.
+136
+[2.] 3. Assessors in each county of this state and the
+137
+City of St. Louis may send personal property assessment
+138
+forms through the mail.
+139
+[3.] 4. The following items of personal property shall
+140
+each constitute separate subclasses of tangible personal
+141
+property and shall be assessed and valued for the purposes
+142
+of taxation at the following percentages of their true value
+143
+in money:
+
+SB 6 24
+144
+(1) Grain and other agricultural crops in an
+145
+unmanufactured condition, one-half of one percent;
+146
+(2) Livestock, twelve percent;
+147
+(3) Farm machinery, twelve percent;
+148
+(4) Motor vehicles which are eligible for registration
+149
+as and are registered as historic motor vehicles pursuant to
+150
+section 301.131 and aircraft which are at least twenty-five
+151
+years old and which are used solely for noncommercial
+152
+purposes and are operated less than two hundred hours per
+153
+year or aircraft that are home built from a kit, five
+154
+percent;
+155
+(5) Poultry, twelve percent; [and]
+156
+(6) Tools and equipment used for pollution control and
+157
+tools and equipment used in retooling for the purpose of
+158
+introducing new product lines or used for making
+159
+improvements to existing products by any company which is
+160
+located in a state enterprise zone and which is identified
+161
+by any standard industrial classification number cited in
+162
+subdivision (7) of section 135.200, twenty-five percent; and
+163
+(7) Solar panels, racking systems, inverters, and
+164
+related solar equipment, components, materials, and supplies
+165
+installed in connection with solar photovoltaic energy
+166
+systems, as described in subdivision (46) of subsection 2 of
+167
+section 144.030, that were constructed and producing solar
+168
+energy prior to August 9, 2022, five percent.
+169
+[4.] 5. The person listing the property shall enter a
+170
+true and correct statement of the property, in a printed
+171
+blank prepared for that purpose. The statement, after being
+172
+filled out, shall be signed and either affirmed or sworn to
+173
+as provided in section 137.155. The list shall then be
+174
+delivered to the assessor.
+
+SB 6 25
+175
+[5.] 6. (1) All subclasses of real property, as such
+176
+subclasses are established in Section 4(b) of Article X of
+177
+the Missouri Constitution and defined in section 137.016,
+178
+shall be assessed at the following percentages of true value:
+179
+(a) For real property in subclass (1), nineteen
+180
+percent;
+181
+(b) For real property in subclass (2), twelve percent;
+182
+and
+183
+(c) For real property in subclass (3), thirty-two
+184
+percent.
+185
+(2) A taxpayer may apply to the county assessor, or,
+186
+if not located within a county, then the assessor of such
+187
+city, for the reclassification of such taxpayer's real
+188
+property if the use or purpose of such real property is
+189
+changed after such property is assessed under the provisions
+190
+of this chapter. If the assessor determines that such
+191
+property shall be reclassified, he or she shall determine
+192
+the assessment under this subsection based on the percentage
+193
+of the tax year that such property was classified in each
+194
+subclassification.
+195
+[6.] 7. Manufactured homes, as defined in section
+196
+700.010, which are actually used as dwelling units shall be
+197
+assessed at the same percentage of true value as residential
+198
+real property for the purpose of taxation. The percentage
+199
+of assessment of true value for such manufactured homes
+200
+shall be the same as for residential real property. If the
+201
+county collector cannot identify or find the manufactured
+202
+home when attempting to attach the manufactured home for
+203
+payment of taxes owed by the manufactured home owner, the
+204
+county collector may request the county commission to have
+205
+the manufactured home removed from the tax books, and such
+206
+request shall be granted within thirty days after the
+
+SB 6 26
+207
+request is made; however, the removal from the tax books
+208
+does not remove the tax lien on the manufactured home if it
+209
+is later identified or found. For purposes of this section,
+210
+a manufactured home located in a manufactured home rental
+211
+park, rental community or on real estate not owned by the
+212
+manufactured home owner shall be considered personal
+213
+property. For purposes of this section, a manufactured home
+214
+located on real estate owned by the manufactured home owner
+215
+may be considered real property.
+216
+[7.] 8. Each manufactured home assessed shall be
+217
+considered a parcel for the purpose of reimbursement
+218
+pursuant to section 137.750, unless the manufactured home is
+219
+deemed to be real estate as defined in subsection 7 of
+220
+section 442.015 and assessed as a realty improvement to the
+221
+existing real estate parcel.
+222
+[8.] 9. Any amount of tax due and owing based on the
+223
+assessment of a manufactured home shall be included on the
+224
+personal property tax statement of the manufactured home
+225
+owner unless the manufactured home is deemed to be real
+226
+estate as defined in subsection 7 of section 442.015, in
+227
+which case the amount of tax due and owing on the assessment
+228
+of the manufactured home as a realty improvement to the
+229
+existing real estate parcel shall be included on the real
+230
+property tax statement of the real estate owner.
+231
+[9.] 10. (1) The assessor of each county and each
+232
+city not within a county shall use [the trade-in value
+233
+published in the October issue of] a nationally recognized
+234
+automotive trade publication such as the National Automobile
+235
+Dealers' Association Official Used Car Guide, [or its
+236
+successor publication,] Kelley Blue Book, Edmunds, or other
+237
+similar publication as the recommended guide of information
+238
+for determining the true value of motor vehicles described
+
+SB 6 27
+239
+in such publication. The state tax commission shall select
+240
+and make available to all assessors which publication shall
+241
+be used. The assessor of each county and each city not
+242
+within a county shall use the trade-in value published in
+243
+the current October issue of the publication selected by the
+244
+state tax commission. The assessor shall not use a value
+245
+that is greater than the average trade-in value in
+246
+determining the true value of the motor vehicle without
+247
+performing a physical inspection of the motor vehicle. For
+248
+vehicles two years old or newer from a vehicle's model year,
+249
+the assessor may use a value other than average without
+250
+performing a physical inspection of the motor vehicle. In
+251
+the absence of a listing for a particular motor vehicle in
+252
+such publication, the assessor shall use such information or
+253
+publications [which] that, in the assessor's judgment will
+254
+fairly estimate the true value in money of the motor
+255
+vehicle. For motor vehicles with a true value of less than
+256
+fifty thousand dollars as of January 1, 2025, the assessor
+257
+shall not assess such motor vehicle for an amount greater
+258
+than such motor vehicle was assessed in the previous year,
+259
+provided that such motor vehicle was properly assessed in
+260
+the previous year.
+261
+(2) The amendments to this subsection shall become
+262
+effective January 1, 2026.
+263
+[10.] 11. Before the assessor may increase the
+264
+assessed valuation of any parcel of subclass (1) real
+265
+property by more than fifteen percent since the last
+266
+assessment, excluding increases due to new construction or
+267
+improvements, the assessor shall conduct a physical
+268
+inspection of such property.
+269
+[11.] 12. If a physical inspection is required,
+270
+pursuant to subsection [10] 11 of this section, the assessor
+
+SB 6 28
+271
+shall notify the property owner of that fact in writing and
+272
+shall provide the owner clear written notice of the owner's
+273
+rights relating to the physical inspection. If a physical
+274
+inspection is required, the property owner may request that
+275
+an interior inspection be performed during the physical
+276
+inspection. The owner shall have no less than thirty days
+277
+to notify the assessor of a request for an interior physical
+278
+inspection.
+279
+[12.] 13. A physical inspection, as required by
+280
+subsection [10] 11 of this section, shall include, but not
+281
+be limited to, an on-site personal observation and review of
+282
+all exterior portions of the land and any buildings and
+283
+improvements to which the inspector has or may reasonably
+284
+and lawfully gain external access, and shall include an
+285
+observation and review of the interior of any buildings or
+286
+improvements on the property upon the timely request of the
+287
+owner pursuant to subsection 11 of this section. Mere
+288
+observation of the property via a drive-by inspection or the
+289
+like shall not be considered sufficient to constitute a
+290
+physical inspection as required by this section.
+291
+[13.] 14. A county or city collector may accept credit
+292
+cards as proper form of payment of outstanding property tax
+293
+or license due. No county or city collector may charge
+294
+surcharge for payment by credit card which exceeds the fee
+295
+or surcharge charged by the credit card bank, processor, or
+296
+issuer for its service. A county or city collector may
+297
+accept payment by electronic transfers of funds in payment
+298
+of any tax or license and charge the person making such
+299
+payment a fee equal to the fee charged the county by the
+300
+bank, processor, or issuer of such electronic payment.
+301
+[14.] 15. Any county or city not within a county in
+302
+this state may, by an affirmative vote of the governing body
+
+SB 6 29
+303
+of such county, opt out of the provisions of this section
+304
+and sections 137.073, 138.060, and 138.100 as enacted by
+305
+house bill no. 1150 of the ninety-first general assembly,
+306
+second regular session and section 137.073 as modified by
+307
+house committee substitute for senate substitute for senate
+308
+committee substitute for senate bill no. 960, ninety-second
+309
+general assembly, second regular session, for the next year
+310
+of the general reassessment, prior to January first of any
+311
+year. No county or city not within a county shall exercise
+312
+this opt-out provision after implementing the provisions of
+313
+this section and sections 137.073, 138.060, and 138.100 as
+314
+enacted by house bill no. 1150 of the ninety-first general
+315
+assembly, second regular session and section 137.073 as
+316
+modified by house committee substitute for senate substitute
+317
+for senate committee substitute for senate bill no. 960,
+318
+ninety-second general assembly, second regular session, in a
+319
+year of general reassessment. For the purposes of applying
+320
+the provisions of this subsection, a political subdivision
+321
+contained within two or more counties where at least one of
+322
+such counties has opted out and at least one of such
+323
+counties has not opted out shall calculate a single tax rate
+324
+as in effect prior to the enactment of house bill no. 1150
+325
+of the ninety-first general assembly, second regular
+326
+session. A governing body of a city not within a county or
+327
+a county that has opted out under the provisions of this
+328
+subsection may choose to implement the provisions of this
+329
+section and sections 137.073, 138.060, and 138.100 as
+330
+enacted by house bill no. 1150 of the ninety-first general
+331
+assembly, second regular session, and section 137.073 as
+332
+modified by house committee substitute for senate substitute
+333
+for senate committee substitute for senate bill no. 960,
+334
+ninety-second general assembly, second regular session, for
+
+SB 6 30
+335
+the next year of general reassessment, by an affirmative
+336
+vote of the governing body prior to December thirty-first of
+337
+any year.
+338
+[15.] 16. The governing body of any city of the third
+339
+classification with more than twenty-six thousand three
+340
+hundred but fewer than twenty-six thousand seven hundred
+341
+inhabitants located in any county that has exercised its
+342
+authority to opt out under subsection [14] 15 of this
+343
+section may levy separate and differing tax rates for real
+344
+and personal property only if such city bills and collects
+345
+its own property taxes or satisfies the entire cost of the
+346
+billing and collection of such separate and differing tax
+347
+rates. Such separate and differing rates shall not exceed
+348
+such city's tax rate ceiling.
+349
+[16.] 17. Any portion of real property that is
+350
+available as reserve for strip, surface, or coal mining for
+351
+minerals for purposes of excavation for future use or sale
+352
+to others that has not been bonded and permitted under
+353
+chapter 444 shall be assessed based upon how the real
+354
+property is currently being used. Any information provided
+355
+to a county assessor, state tax commission, state agency, or
+356
+political subdivision responsible for the administration of
+357
+tax policies shall, in the performance of its duties, make
+358
+available all books, records, and information requested,
+359
+except such books, records, and information as are by law
+360
+declared confidential in nature, including individually
+361
+identifiable information regarding a specific taxpayer or
+362
+taxpayer's mine property. For purposes of this subsection,
+363
+"mine property" shall mean all real property that is in use
+364
+or readily available as a reserve for strip, surface, or
+365
+coal mining for minerals for purposes of excavation for
+
+SB 6 31
+366
+current or future use or sale to others that has been bonded
+367
+and permitted under chapter 444.
+

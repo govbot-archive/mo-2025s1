@@ -1,0 +1,149 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+HOUSE BILL NO. 1
+103RD GENERAL ASSEMBLY
+INTRODUCED BY REPRESENTATIVE MURPHY.
+3318H.02I JOSEPHENGLER,ChiefClerk
+AN ACT
+To amend chapter 67, RSMo, by adding thereto one new section relating to building permit
+applications.
+Be it enacted by the General Assembly of the state of Missouri, as follows:
+Section A. Chapter 67, RSMo, is amended by adding thereto one new section, to be
+2 known as section 67.492, to read as follows:
+67.492. 1. As used in this section, the following terms mean:
+2 (1) "Level 1 building permit", a permit to perform construction, maintenance,
+3 repairs, or replacements related to the following categories:
+4 (a) A building structure with less than seven thousand five hundred square feet
+5 that is a residential unit, whether a single-family residential unit or a single-family
+6 residential dwelling;
+7 (b) An accessory structure;
+8 (c) Alarms;
+9 (d) Electrical;
+10 (e) Irrigation;
+11 (f) Landscaping;
+12 (g) Mechanical;
+13 (h) Plumbing; or
+14 (i) Roofing;
+15 (2) "Level 2 building permit", a permit to perform construction, maintenance,
+16 repairs, or replacements related to the following categories:
+EXPLANATION — Matter enclosed in bold-faced brackets [thus] in the above bill is not enacted and is
+intended to be omitted from the law. Matter in bold-face type in the above bill is proposed language.
+
+HB 1 2
+17 (a) A building structure with at least seven thousand five hundred square feet
+18 that is a residential unit, whether a single-family residential unit or a single-family
+19 residential dwelling;
+20 (b) An accessory structure;
+21 (c) Alarms;
+22 (d) Electrical;
+23 (e) Irrigation;
+24 (f) Landscaping;
+25 (g) Mechanical;
+26 (h) Plumbing; or
+27 (i) Roofing;
+28 (3) "Level 3 building permit", a permit to perform construction, maintenance,
+29 repairs, or replacements related to signs or nonresidential buildings with less than
+30 twenty-five thousand square feet;
+31 (4) "Level 4 building permit", a permit to perform construction, maintenance,
+32 repairs, or replacements related to the following categories:
+33 (a) Multifamily residential property not exceeding fifty units;
+34 (b) Site-plan approvals and subdivision plats not requiring a public hearing or
+35 public notice; or
+36 (c) Lot grading and site alteration;
+37 (5) "Level 5 building permit", a site-specific building permit obtained under a
+38 building permit intended for use by builders who expect to construct identical single-
+39 family or two-family dwellings or townhomes on a repetitive basis;
+40 (6) "Level 6 building permit", a single-family residential dwelling permit
+41 applied for by a contractor licensed in this state on behalf of a property owner who
+42 participates in a federal Community Development Block Grant disaster recovery
+43 (CDBG-DR) appropriation within this state;
+44 (7) "Rebuildingarea",anareathathasbeendestroyedbyanaturaldisasterthat
+45 results in the governor proclaiming a state of emergency for such area as provided in
+46 chapter 44.
+47 2. (1) A political subdivision with authority to grant a building permit under
+48 statelaworlocalordersorordinancesshallapprove,approvewithconditions,ordenya
+49 building permit application within the following deadlines after receipt of a completed
+50 and sufficient application:
+51 (a) For a level 1 building permit, thirty business days;
+52 (b) For a level 2, level 3, or level 4 building permit, forty-five business days;
+53 (c) For a level 5 building permit, twelve business days; and
+
+HB 1 3
+54 (d) Foralevel6buildingpermit,tenbusinessdays,unlessthepermitapplication
+55 failstosatisfystatelaworlocalordersorordinancesrelatingtosingle-familyresidential
+56 dwelling construction, maintenance, repairs, or replacements.
+57 (2) A deadline listed in subdivision (1) of this subsection shall not apply if the
+58 building permit applicant waives the deadline in writing.
+59 (3) No political subdivision shall require the waiver of the deadlines in this
+60 subsection as a condition precedent to reviewing an applicant's building permit
+61 application.
+62 3. A political subdivision shall meet the deadlines described in this section for
+63 reviewing building permit applications unless the deadlines set by local orders or
+64 ordinances are shorter than the deadlines required in this section.
+65 4. (1) After a building permit applicant submits an application to a political
+66 subdivision, the political subdivision shall provide written notice to the applicant within
+67 five business days after receipt of the application advising the applicant what
+68 information, if any, is needed to deem or determine that the application is properly
+69 completed in compliance with the filing requirements published by the political
+70 subdivision.
+71 (2) If the political subdivision does not provide timely written notice that the
+72 applicant has not submitted the properly completed application, the application shall be
+73 automatically deemed or determined to be properly completed and accepted.
+74 5. A political subdivision shall maintain on the political subdivision's website a
+75 policy containing procedures and expectations for expedited processing of building
+76 permits and development orders required by law to be expedited.
+77 6. (1) If a political subdivision fails to meet a deadline established under this
+78 section, the political subdivision shall reduce the building permit fee by ten percent for
+79 each business day that the political subdivision fails to meet the deadline.
+80 (2) Each ten-percent reduction shall be based on the original amount of the
+81 building permit fee.
+82 (3) No reduction of the fee shall occur under subdivision (1) of this subsection if:
+83 (a) The political subdivision and the building permit applicant agree, in writing,
+84 to a reasonable extension of time; or
+85 (b) The delay is caused by the applicant.
+86 (4) (a) No political subdivision shall be required to reduce the building permit
+87 feeifthepoliticalsubdivisionprovideswrittennoticetotheapplicantbyemailorUnited
+88 States Postal Service within the respective deadlines established under this section that
+89 specifically states the reasons the permit application fails to satisfy state law or local
+90 orders or ordinances.
+
+HB 1 4
+91 (b) The written notice shall state that the applicant has ten business days after
+92 receiving the written notice to submit revisions to correct the permit application and
+93 that failure to correct the application within ten business days will result in a denial of
+94 the application.
+95 (c) If the applicant submits revisions within ten business days after receiving the
+96 written notice, the political subdivision shall have ten business days after receiving the
+97 revisions to approve or deny the building permit unless the applicant agrees, in writing,
+98 to a longer period.
+99 (d) If the political subdivision fails to issue or deny the building permit within
+100 ten business days after receiving the revisions, the political subdivision shall reduce the
+101 building permit fee by twenty percent for each business day that the political
+102 subdivision fails to meet the deadline unless the applicant agrees, in writing, to a longer
+103 period.
+104 7. If a political subdivision refunds a building permit fee under this section, the
+105 political subdivision shall recalculate any surcharge related to the permit and fee
+106 collected by the political subdivision. The recalculation shall be based on the amount of
+107 the building permit fees after the refund.
+108 8. (1) If a contractor is performing construction, maintenance, repairs, or
+109 replacements in a rebuilding area and such construction, maintenance, repairs, or
+110 replacements would require any level of building permit defined in subsection 1 of this
+111 section, the contractor may begin such construction, maintenance, repairs, or
+112 replacements in such rebuilding area without a permit as required under this section.
+113 (2) This subsection shall not be construed to exempt such construction,
+114 maintenance, repairs, or replacements in a rebuilding area from any otherexisting state
+115 law or rule or a local order or ordinance related to safety requirements for such
+116 construction, maintenance, repairs, or replacements.
+117 9. This section shall apply only to construction, maintenance, repairs, or
+118 replacements in a rebuilding area requiring any level of building permit defined in
+119 subsection 1 of this section.
+✔

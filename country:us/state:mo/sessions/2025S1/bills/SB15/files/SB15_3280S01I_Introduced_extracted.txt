@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - 3280S.01I - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+FIRST EXTRAORDINARY SESSION OF THE
+FIRST REGULAR SESSION
+SENATE BILL NO. 15
+103RD GENERA L ASSEMBLY
+INTRODUCED BY SENATOR MOON.
+3280S.01I KRISTINA MARTIN, Secretary
+AN ACT
+To amend chapter 260, RSMo, by adding thereto one new section relating to environmental
+manipulation.
+Be it enacted by the General Assembly of the State of Missouri, as follows:
+1
+Section A. Chapter 260, RSMo, is amended by adding thereto
+2
+one new section, to be known as section 260.1160, to read as
+3
+follows:
+1
+260.1160. 1. As used in this section, the term
+2
+"environmental manipulation" means:
+3
+(1) A type of weather modification that aims to change
+4
+the amount or type of precipitation that falls from clouds
+5
+by dispersing substances into the air that serve as cloud
+6
+condensation or ice nuclei, which alter the microphysical
+7
+processes within the cloud; or
+8
+(2) Pollution or biological agents dropped from any
+9
+form of aircraft designed to alter the earth's atmosphere,
+10
+manipulate the environment, or cause harm to food supply.
+11
+2. The use of any form of environmental manipulation
+12
+is prohibited in this state. This subsection shall not
+13
+prevent the use of pesticides on any farming or ranching
+14
+operation within this state. Any person using a form of
+15
+environmental manipulation shall be held civilly liable for
+
+SB 15 2
+16
+any damages, including actual damages and injunctive relief,
+17
+as the result of the use of such environmental manipulation.
+
