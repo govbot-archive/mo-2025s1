@@ -114,6 +114,8 @@
     "division_id": "ocd-division/country:us/state:mo"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T20:33:53Z"
+    "logs_latest_update": "2026-12-12T20:33:53Z",
+    "text_extraction_latest_update": "2026-12-12T20:35:33.079375Z",
+    "text_extraction_from_logs_update": "2026-12-12T20:33:53Z"
   }
 }
